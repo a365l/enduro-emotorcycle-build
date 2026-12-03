@@ -3,7 +3,7 @@
 
 ## What I did
 - Chamfered the rotor edges so that if the adapter and rotor ever touch, it rubs instead of catching a cut-out.
-- Checked the Fardriver Functions settings. Cruise Function was already OFF. Assist Roll Function was ON.
+- Checked the Fardriver Functions settings. Cruise Function was already OFF. Assist Roll Function was ON. Energy feedback is set to EABS medium. Gear power outputs: high 85%, middle 50%, low 50%.
 
 ## Decisions made
 -
@@ -22,3 +22,4 @@
 |---|---|---|
 | 01 | [01-rotor-chamfered.jpg](media/26-12-03/01-rotor-chamfered.jpg) | Rotor after chamfering the edges. Check for burrs left by filing. |
 | 02 | [02-fardriver-functions-cruise-off-assist-roll-on.png](media/26-12-03/02-fardriver-functions-cruise-off-assist-roll-on.png) | Fardriver Functions page: Cruise OFF, P OFF, RE OFF, Assist Roll ON. |
+| 03 | [03-fardriver-base-params-eabs-medium.png](media/26-12-03/03-fardriver-base-params-eabs-medium.png) | Base parameters: Energy feedback = EABS medium; three-speed power/speed settings. |
