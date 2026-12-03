@@ -60,3 +60,4 @@ Peg parts chosen:
 | 15 | [15-cranks-off-bb-cup-spindle.jpg](media/26-12-03/15-cranks-off-bb-cup-spindle.jpg) | Cranks off: square-taper spindle and BB cup, crank arm and spacer on the floor. |
 | 16 | [16-splined-bb-tool-test-fit.jpg](media/26-12-03/16-splined-bb-tool-test-fit.jpg) | Splined BB removal tool held up to the cup before trying it. |
 | 17 | [17-bb-cartridge-out-120mm-bsa.jpg](media/26-12-03/17-bb-cartridge-out-120mm-bsa.jpg) | BB cartridge removed. Marking: 120 mm shell, BC 1.37" x 24T (BSA), 167 mm spindle. |
+| 18 | [18-empty-bb-shell-and-cartridge.jpg](media/26-12-03/18-empty-bb-shell-and-cartridge.jpg) | Empty BB shell with its threads showing, next to the removed cartridge. The whole cartridge came out from one side. |
