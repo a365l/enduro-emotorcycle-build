@@ -61,3 +61,5 @@ Peg parts chosen:
 | 16 | [16-splined-bb-tool-test-fit.jpg](media/26-12-03/16-splined-bb-tool-test-fit.jpg) | Splined BB removal tool held up to the cup before trying it. |
 | 17 | [17-bb-cartridge-out-120mm-bsa.jpg](media/26-12-03/17-bb-cartridge-out-120mm-bsa.jpg) | BB cartridge removed. Marking: 120 mm shell, BC 1.37" x 24T (BSA), 167 mm spindle. |
 | 18 | [18-empty-bb-shell-and-cartridge.jpg](media/26-12-03/18-empty-bb-shell-and-cartridge.jpg) | Empty BB shell with its threads showing, next to the removed cartridge. The whole cartridge came out from one side. |
+| 19 | [19-spare-washer-seated-in-bb-shell-mouth.jpg](media/26-12-03/19-spare-washer-seated-in-bb-shell-mouth.jpg) | A spare washer sits snugly in the mouth of the BB shell without falling through. The shell bore opening is about the same size as the washer. |
+| 20 | [20-spare-washer-measured-approx-38-40mm.jpg](media/26-12-03/20-spare-washer-measured-approx-38-40mm.jpg) | That washer against a tape: about 38-40 mm across. So the shell opening is roughly 40 mm, which agrees with my earlier rough reading. The 50 mm square washers will cover it with ~5 mm of face either side. |
