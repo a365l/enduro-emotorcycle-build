@@ -9,6 +9,8 @@
 
 - ⚠️ Later run: after the wheel stopped, the whirring/hum carried on **indefinitely** until I switched the key off, even with Assist Roll OFF and regen none. FL-008 is not fixed.
 
+- Filmed 6 runs aimed at the caliper. Run 4 ends with a sharp knock at 15.70 s. That's exactly when the wheel stops, and the whole frame jolts in the same instant (frames 09). This fits the stop-jolt (wheel momentum released into the hanging bike), but rotor contact isn't ruled out. Marker test needed.
+
 ## Decisions made
 - Settings for testing: Cruise OFF, P OFF, Assist Roll OFF, Energy feedback none.
 
@@ -30,3 +32,6 @@
 | 04 | [04-bench-run-3-releases-knock.mov](media/26-12-03/04-bench-run-3-releases-knock.mov) | 3 throttle bursts after the settings change. Each one winds down, with no runaway. Possible knock at the end. |
 | 05 | [05-bench-run-spectrogram.png](media/26-12-03/05-bench-run-spectrogram.png) | Spectrogram: three rise/fall motor tones (~5-9 s, 10.5-15.5 s, 16.5-20.5 s), each falling back to quiet. |
 | 06 | [06-last-4s-waveform.png](media/26-12-03/06-last-4s-waveform.png) | Last 4 s waveform: biggest spike lines up with the phone being handled. |
+| 07 | [07-six-runs-caliper-view.mov](media/26-12-03/07-six-runs-caliper-view.mov) | 6 runs filmed at the caliper. |
+| 08 | [08-six-runs-spectrogram.png](media/26-12-03/08-six-runs-spectrogram.png) | Spectrogram: 6 bursts; a broadband spike at the end of run 4 (~15.7 s); a low steady hum ~25-28.5 s. |
+| 09 | [09-run4-stop-frames-14.9-16.1s.jpg](media/26-12-03/09-run4-stop-frames-14.9-16.1s.jpg) | Frames every 0.1 s around the knock: wheel stops and the whole image jolts at the same moment. |
