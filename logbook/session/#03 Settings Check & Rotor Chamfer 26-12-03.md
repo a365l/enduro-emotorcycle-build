@@ -34,7 +34,8 @@ Peg parts chosen:
 - Bolt: M8 x 200 part-threaded, BZP, grade 8.8 (8.8 stamped on the heads), 5 pack, eBay, £14.99. Rejected A2 stainless because it's weaker (less clamp force), and the joint relies only on friction.
 - Inner washers: M8 50 x 50 x 3 mm square plate washers, zinc carbon steel, pack of 15, Amazon, £13.99. These cover the ~40 mm BB bore.
 - Outer washers: M8 x 25 mm, A4 stainless, 6 pack, eBay, £2.38.
-- Still to get: M8 nyloc, Loctite 243, square taper crank puller.
+- Already have: crank puller, Loctite. Dad has M8 nuts.
+- Cranks off with the puller (photo 15). Square taper spindle, splined BB cup. Test-fitting my splined BB tool (photo 16).
 - Ready-made BB peg kits (EBM, Golden Motor) only fit 68-73 mm shells, so they won't fit mine.
 - Risk: the bolt only has about 28 mm of thread. If the clamp stack is under ~172 mm, the nut runs out of thread, so pack it out with spare square washers. Check on the bench before fitting. Plan: M8 x 200 grade 8.8 bolt, cut to length after test fitting. Still need: and whether the square washers clear the bash plate.
 
@@ -55,3 +56,5 @@ Peg parts chosen:
 | 12 | [12-bb-width-tape-side-view.jpg](media/26-12-03/12-bb-width-tape-side-view.jpg) | Tape across the frame at BB height, from the left side. |
 | 13 | [13-bb-width-tape-rear-view.jpg](media/26-12-03/13-bb-width-tape-rear-view.jpg) | Same measurement from behind: tape across the frame, about 13.3 cm. |
 | 14 | [14-tape-reading-133mm.jpg](media/26-12-03/14-tape-reading-133mm.jpg) | Tape reading close up: about 133 mm (5.25 in). |
+| 15 | [15-cranks-off-bb-cup-spindle.jpg](media/26-12-03/15-cranks-off-bb-cup-spindle.jpg) | Cranks off: square-taper spindle and BB cup, crank arm and spacer on the floor. |
+| 16 | [16-splined-bb-tool-test-fit.jpg](media/26-12-03/16-splined-bb-tool-test-fit.jpg) | Splined BB removal tool held up to the cup before trying it. |
