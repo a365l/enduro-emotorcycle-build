@@ -24,7 +24,7 @@
 -
 
 ## Pegs instead of pedals (started)
-I want moto pegs instead of pedals. The method I'm copying is from a TikTok (@ebikes_ireland26). Reference screenshots are in media/26-12-03/reference-pegs-tiktok/ and are someone else's work, not evidence from my bike. Stack: bolt head, round washer, peg, square washer, BB shell, square washer, peg, round washer, nut. Nothing but clamp friction stops the pegs rotating, so this needs checking. Cranks are off (photo 10). Still need: BB shell width, and whether the square washers clear the bash plate.
+I want moto pegs instead of pedals. The method I'm copying is from a TikTok (@ebikes_ireland26). Reference screenshots are in media/26-12-03/reference-pegs-tiktok/ and are someone else's work, not evidence from my bike. Stack: bolt head, round washer, peg, square washer, BB shell, square washer, peg, round washer, nut. Nothing but clamp friction stops the pegs rotating, so this needs checking. Cranks are off (photo 10). BB bore measured roughly 40 mm across, and the shell is roughly 100-120 mm wide (rough measurement, re-measure exactly). Plan: M8 x 200 grade 8.8 bolt, cut to length after test fitting. Still need: and whether the square washers clear the bash plate.
 
 ## Photo log
 | # | File | What it shows |
