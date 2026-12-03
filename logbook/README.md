@@ -16,3 +16,4 @@ Each session covers: What I did, Decisions made, Related files, Blockers / open 
 |---------|------|-------|---------|
 | [#01](./session/%2301%20Unlogged%20Build%20Time%20-%20Phases%200-2.md) | Before 21/11/26 | 0-2 | Unlogged - full build, donor bikes, QS205 + Fardriver upgrade (~100+ hrs, estimate) |
 | [#02](./session/%2302%20Brakes%2C%20Ignition%20%26%20Smoke%20Diagnosis%2026-11-21.md) | 21/11/26 | 3 | First logged session - brakes, ignition wiring, lights/12 V plan, bench runs, smoke diagnosis, runaway throttle |
+| [#03](./session/%2303%20Settings%20Check%20%26%20Rotor%20Chamfer%2026-12-03.md) | 03/12/26 | 3 | Rotor chamfered, Fardriver settings checked (Cruise already off, Assist Roll on) |
