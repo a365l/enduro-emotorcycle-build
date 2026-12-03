@@ -152,6 +152,8 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 - Still needed: Graph-tab screenshot of throttle voltage + phase current while it hums.
 - Possibly the same cause as FL-007, or a hold/regen setting (Energy feedback was on 0-follow).
 
+**Update 03/12/26:** with Cruise OFF, Assist Roll OFF and Energy feedback none, runs mostly wound down cleanly, but on one run the hum continued indefinitely after the wheel stopped, until key off. So the settings are not the whole cause. Next suspect: throttle signal not returning to idle (wiring/adapter, or a sticky throttle).
+
 **Fix:** Check throttle V + phase current in the Graph tab while it hums. Try Cruise/P off and regen 1 (none).
 
 **Retest result:** PENDING

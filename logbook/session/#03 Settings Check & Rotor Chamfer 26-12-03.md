@@ -7,6 +7,8 @@
 - Heard a possible knock at the end of the video. The audio has a transient around 21 s (as the wheel stopped) and a bigger one around 24 s, when the phone was being picked up. Not confirmed as rotor contact - marker test needed.
 - Checked the Fardriver Functions settings. Cruise Function was already OFF. Assist Roll Function was ON. Energy feedback is set to EABS medium. Gear power outputs: high 85%, middle 50%, low 50%.
 
+- ⚠️ Later run: after the wheel stopped, the whirring/hum carried on **indefinitely** until I switched the key off, even with Assist Roll OFF and regen none. FL-008 is not fixed.
+
 ## Decisions made
 - Settings for testing: Cruise OFF, P OFF, Assist Roll OFF, Energy feedback none.
 
