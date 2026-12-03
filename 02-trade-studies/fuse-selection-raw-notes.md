@@ -31,7 +31,7 @@ The 72 V accessory circuits (key feed, DC-DC input, charger line) had no fuses, 
 - 72 V side: 10x38 **gPV, 1000 V DC** fuses in DIN-rail holders, mounted on a short 35 mm DIN rail in the battery box
   - Key feed: 3 A
   - DC-DC input: 3 A
-  - Charger line: 10 A (check charger output current first)
+  - Charger line: already has a yellow 20 A car blade fuse at the battery (photo 05, session 02). It works in normal use, but it's 32 V rated and may not break a 72 V DC fault. Low-priority upgrade to a 10 A gPV once the charger's output current is checked.
   - Main power: protected by the BMS for now. A DC-rated main fuse/breaker (~125-150 A, ≥100 V DC) is a later upgrade.
 - 12 V side: standard blade fuses in a 6-way fuse box (light bar 7.5 A; headlight / indicators / horn 2-5 A)
 - Holders as close to B+ as possible. Ferrules on wire ends in screw terminals. Wire everything dead (XT unplugged); fit the fuse last.
