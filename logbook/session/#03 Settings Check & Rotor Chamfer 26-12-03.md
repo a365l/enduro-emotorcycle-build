@@ -36,6 +36,7 @@ Peg parts chosen:
 - Outer washers: M8 x 25 mm, A4 stainless, 6 pack, eBay, £2.38.
 - Already have: crank puller, Loctite. Dad has M8 nuts.
 - Cranks off with the puller (photo 15). Square taper spindle, splined BB cup. Test-fitting my splined BB tool (photo 16).
+- BB cartridge out (photo 17), unscrewed from the chainring side. Marked "L 120 R, BC1.37" x 24T, 167mm": 120 mm shell, BSA thread, 167 mm spindle. So the shell is 120 mm, not the ~133 mm I measured with the tape (I was measuring across the frame plates). This changes the bolt: on the M8 x 200 the thread only starts ~172 mm from the head, so the clamp stack (~150-170 mm) would need packing. M8 x 180 suits better.
 - Ready-made BB peg kits (EBM, Golden Motor) only fit 68-73 mm shells, so they won't fit mine.
 - Risk: the bolt only has about 28 mm of thread. If the clamp stack is under ~172 mm, the nut runs out of thread, so pack it out with spare square washers. Check on the bench before fitting. Plan: M8 x 200 grade 8.8 bolt, cut to length after test fitting. Still need: and whether the square washers clear the bash plate.
 
@@ -58,3 +59,4 @@ Peg parts chosen:
 | 14 | [14-tape-reading-133mm.jpg](media/26-12-03/14-tape-reading-133mm.jpg) | Tape reading close up: about 133 mm (5.25 in). |
 | 15 | [15-cranks-off-bb-cup-spindle.jpg](media/26-12-03/15-cranks-off-bb-cup-spindle.jpg) | Cranks off: square-taper spindle and BB cup, crank arm and spacer on the floor. |
 | 16 | [16-splined-bb-tool-test-fit.jpg](media/26-12-03/16-splined-bb-tool-test-fit.jpg) | Splined BB removal tool held up to the cup before trying it. |
+| 17 | [17-bb-cartridge-out-120mm-bsa.jpg](media/26-12-03/17-bb-cartridge-out-120mm-bsa.jpg) | BB cartridge removed. Marking: 120 mm shell, BC 1.37" x 24T (BSA), 167 mm spindle. |
