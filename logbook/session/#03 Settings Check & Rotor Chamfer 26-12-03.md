@@ -23,6 +23,9 @@
 ## Next session
 -
 
+## Pegs instead of pedals (started)
+I want moto pegs instead of pedals. The method I'm copying is from a TikTok (@ebikes_ireland26). Reference screenshots are in media/26-12-03/reference-pegs-tiktok/ and are someone else's work, not evidence from my bike. Stack: bolt head, round washer, peg, square washer, BB shell, square washer, peg, round washer, nut. Nothing but clamp friction stops the pegs rotating, so this needs checking. Cranks are off (photo 10). Still need: BB shell width, and whether the square washers clear the bash plate.
+
 ## Photo log
 | # | File | What it shows |
 |---|---|---|
@@ -35,3 +38,4 @@
 | 07 | [07-six-runs-caliper-view.mov](media/26-12-03/07-six-runs-caliper-view.mov) | 6 runs filmed at the caliper. |
 | 08 | [08-six-runs-spectrogram.png](media/26-12-03/08-six-runs-spectrogram.png) | Spectrogram: 6 bursts; a broadband spike at the end of run 4 (~15.7 s); a low steady hum ~25-28.5 s. |
 | 09 | [09-run4-stop-frames-14.9-16.1s.jpg](media/26-12-03/09-run4-stop-frames-14.9-16.1s.jpg) | Frames every 0.1 s around the knock: wheel stops and the whole image jolts at the same moment. |
+| 10 | [10-bb-cranks-off-socket-on-bb.jpg](media/26-12-03/10-bb-cranks-off-socket-on-bb.jpg) | Cranks off, socket on the bottom bracket, bash plate just below the shell. Start of the peg conversion. |
