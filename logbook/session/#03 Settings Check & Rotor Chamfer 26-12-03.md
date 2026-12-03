@@ -36,7 +36,7 @@ Peg parts chosen:
 - Outer washers: M8 x 25 mm, A4 stainless, 6 pack, eBay, £2.38.
 - Already have: crank puller, Loctite. Dad has M8 nuts.
 - Cranks off with the puller (photo 15). Square taper spindle, splined BB cup. Test-fitting my splined BB tool (photo 16).
-- BB cartridge out (photo 17), unscrewed from the chainring side. Marked "L 120 R, BC1.37" x 24T, 167mm": 120 mm shell, BSA thread, 167 mm spindle. So the shell is 120 mm, not the ~133 mm I measured with the tape (I was measuring across the frame plates). This changes the bolt: on the M8 x 200 the thread only starts ~172 mm from the head, so the clamp stack (~150-170 mm) would need packing. M8 x 180 suits better.
+- BB cartridge out (photo 17), unscrewed from the chainring side. Marked "L 120 R, BC1.37" x 24T, 167mm": 120 mm shell, BSA thread, 167 mm spindle. So the shell is 120 mm, not the ~133 mm I measured with the tape (I was measuring across the frame plates). This changes the bolt: on the M8 x 200 the thread only starts ~172 mm from the head, so the clamp stack (~150-170 mm) would need packing. Changed the order to M8 x 190 before paying. It works with peg end blocks of 16-25 mm each, and if they're thinner I pack it out with spare square washers. Too long can be fixed, too short can't.
 - Ready-made BB peg kits (EBM, Golden Motor) only fit 68-73 mm shells, so they won't fit mine.
 - Risk: the bolt only has about 28 mm of thread. If the clamp stack is under ~172 mm, the nut runs out of thread, so pack it out with spare square washers. Check on the bench before fitting. Plan: M8 x 200 grade 8.8 bolt, cut to length after test fitting. Still need: and whether the square washers clear the bash plate.
 
