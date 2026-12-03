@@ -192,7 +192,7 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 **Fix:** Scrape tips clean, read the units on the display, confirm with diode mode, then a fused no-load power test (expect 12-14 V).
 
-**Retest result:** Resistance check passed. Powered test PENDING.
+**Retest result:** Resistance check passed. 03/12/2026 continuity check, unit unpowered: In+ to In- no beep, In+ to Out+ no beep, Out+ to Out- no beep, In- to Out- beeped (shared ground, normal on non-isolated converters). No dead short when off. Powered test PENDING. It can still fail once it's live, so the fused no-load test is still needed.
 
 **Lesson:** Check the units and probe contact before condemning a part.
 

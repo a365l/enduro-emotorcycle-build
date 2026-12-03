@@ -23,6 +23,9 @@
 ## Next session
 -
 
+## DC-DC continuity check
+Continuity check with the converter unpowered and disconnected. Only In- to Out- beeped, which means a shared ground. No beep on In+ to In-, In+ to Out+ or Out+ to Out-, so no dead short. That only proves it isn't shorted while it's off. Next is the fused no-load power test when the fuses arrive (expect 12-14 V; ~70 V means scrap it). See FL-010.
+
 ## Pegs instead of pedals (started)
 I want moto pegs instead of pedals. The method I'm copying is from a TikTok (@ebikes_ireland26). Reference screenshots are in media/26-12-03/reference-pegs-tiktok/ and are someone else's work, not evidence from my bike. Stack: bolt head, round washer, peg, square washer, BB shell, square washer, peg, round washer, nut. Nothing but clamp friction stops the pegs rotating, so this needs checking. Correction: the cranks are still on. The chrome part in photos 10 and 11 is the crank arm with the pedal on it. The BB threads stick out past the frame shell on each side (photo 11). Bore roughly 40 mm; first width reading of 10-12 cm probably included the protruding threads. Second reading, face to face on the frame: about 13-14 cm. This is wider than the first reading (10-12 cm, which I thought included the threads), so the two don't agree. Measured with a tape across the frame at BB height (photos 12-14): about 133 mm. The hook was on the outside of the frame plate, so this is frame width at the BB. Confirm it matches the shell faces when the BB is out. Bolt length depends on the thickness of the peg mounts. Plan: M8 x 200 grade 8.8 bolt, cut to length after test fitting. Still need: and whether the square washers clear the bash plate.
 
