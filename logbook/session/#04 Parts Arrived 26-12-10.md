@@ -1,0 +1,27 @@
+# Session 04 - 10/12/26 - Parts Arrived
+- Phase 3, waiting on parts before fitting brakes, fuses and pegs
+
+## What I did
+- 08/12: new rotor (Shimano SM-RT66 180mm) and D02S sintered pads arrived from Halfords.
+- 10/12: Amazon/eBay parts arrived: Aongray ratchet crimper, Bolatus 80pc blade fuse kit, Heschen 3A gPV 10x38 1000V DC fuses, DEWIN PV fuse holders (in the box), M8 x 25 washers. Photo 01.
+- Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
+
+## Decisions made
+- Order of work once everything's here: brakes first (safety), then fuses, then DC-DC powered test, then pegs.
+
+## Related files
+- `../../06-failure-log/failure-log.md` (FL-004, FL-006, FL-010)
+- `#03 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
+
+## Blockers / open questions
+- Peg bolts not here yet.
+
+## Next session
+- Old pads out and photographed (FL-004 evidence), measure old rotor, fit new rotor + pads (Loctite on rotor bolts, no grease), check clearance (FL-006), bed in.
+- Fuse holders zip-tied on the key feed and DC-DC input, 3A gPV each, fuse in last.
+- DC-DC fused no-load test (12-14 V = pass).
+
+## Photo log
+| # | File | What it shows |
+|---|---|---|
+| 01 | [01-parts-delivery-fuses-crimper-washers.jpg](media/26-12-10/01-parts-delivery-fuses-crimper-washers.jpg) | Delivery: ratchet crimper, 80pc blade fuses, Heschen gPV fuses, box with the DEWIN holders, M8 x 25 washers. |
