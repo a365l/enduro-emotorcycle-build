@@ -7,6 +7,7 @@
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
+- Blade fuse kit (photo 02) is for the 12 V side only (after the DC-DC), never the 72 V side, because blade fuses are only rated to 32 V. Lights feed: headlight + rear bar ~75 W at 12 V = ~6.3 A, so a 10 A blade on the 12 V output.
 - Order of work once everything's here: brakes first (safety), then fuses, then DC-DC powered test, then pegs.
 
 ## Related files
@@ -25,3 +26,4 @@
 | # | File | What it shows |
 |---|---|---|
 | 01 | [01-parts-delivery-fuses-crimper-washers.jpg](media/26-12-10/01-parts-delivery-fuses-crimper-washers.jpg) | Delivery: ratchet crimper, 80pc blade fuses, Heschen gPV fuses, box with the DEWIN holders, M8 x 25 washers. |
+| 02 | [02-blade-fuse-kit-12v-side-only.jpg](media/26-12-10/02-blade-fuse-kit-12v-side-only.jpg) | Bolatus 80pc blade fuse kit (standard + mini, 2-40 A). For the 12 V side only. |
