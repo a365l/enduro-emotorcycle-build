@@ -30,6 +30,7 @@
 - New SM-RT66 going on the hub (photo 34): first lock plate fitted with "TOP" facing out under two bolts. The motor cable leaves the axle and runs over the rotor face, so the zip tie needs to hold it clear of the spinning rotor (the cable is stationary, the rotor turns with the hub).
 - New rotor fitted to the wheel (photo 36). Wheel ready to go back in. Adapter, standoffs and bolts laid out on the cardboard.
 - Reminders for reassembly (photo 37): throttle connector is unplugged from the controller, so reconnect it. The ignition wire has fallen out of its crimp again (FL-009 recurrence), so redo it properly before any powered test.
+- ~22:50: trying to refit the rear wheel on my own in a packed garage (photo 38). The bike was hanging from the ratchet strap, the wheel, cable and parts were all going at once, and boxes were stacked everywhere. Too many things to hold at once. Lesson: get the bike stable and supported first (frame or swingarm on a block) so both hands are free, or get a second person for the wheel refit.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -105,3 +106,4 @@ Tonight went from properly frustrated to triumphant.
 | 35 | [35-new-rotor-all-six-bolts-lock-plates.jpg](media/26-12-10/35-new-rotor-all-six-bolts-lock-plates.jpg) | New SM-RT66 fitted: all six new Torx bolts in, three lock plates fitted. Rotation arrow on the right. |
 | 36 | [36-wheel-ready-new-rotor-adapter-parts.jpg](media/26-12-10/36-wheel-ready-new-rotor-adapter-parts.jpg) | Rear wheel with the new SM-RT66 fitted, ready to go back in. Adapter and mount hardware on the cardboard. |
 | 37 | [37-throttle-unplugged-ignition-crimp-failed.jpg](media/26-12-10/37-throttle-unplugged-ignition-crimp-failed.jpg) | Reminder photo: throttle plug disconnected at the controller, and the ignition wire has pulled out of its crimp again. |
+| 38 | [38-cramped-garage-refitting-wheel.jpg](media/26-12-10/38-cramped-garage-refitting-wheel.jpg) | What working conditions actually look like: bike hanging from the strap, wheel on the floor, boxes stacked all round, trying to hold it all at once. |
