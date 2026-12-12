@@ -26,6 +26,17 @@
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
+## How tonight actually went (12/12)
+Tonight went from properly frustrated to triumphant.
+
+**Frustration (~21:45-22:00).** Nothing seemed to work. The garage had been tidied and everything moved around, so I couldn't find my tools, including my old crimpers. The new ratchet crimper wasn't squashing the yellow lug (photo 22). The only terminals I had were the wrong size for my wire, so I had to trim strands to make a crimp work. I even blamed the crimper. I nearly packed it in for the night, and I noted that you shouldn't push on with 72 V work while you're frustrated.
+
+**Fear (~22:00-22:10).** Once I found my old crimper and finished the harness, I was honestly scared to plug the XT in. This was the first time I'd put 72 V into something I'd wired myself, with a converter I'd previously thought might be shorted. I worried it would bang, burn or blow the fuse loudly. I went through it step by step instead: checked polarity, fuse in, holder closed, nothing on the output, probes ready, and the fuse holder lever as my off switch.
+
+**Triumph (22:13).** Plugged it in. No smoke, no smell, fuse held. **The meter read 12.29 V** (photo 27). The converter works, my fused wiring works, and I did it properly and safely.
+
+**What I took from it:** the fear came from not trusting my own setup. The answer was a fuse sized to protect the wire, checking polarity and planning how to switch it off before switching on. Next time: a fixed tool layout so a tidy-up can't derail a session.
+
 ## Decisions made
 - Blade fuse kit (photo 02) is for the 12 V side only (after the DC-DC), never the 72 V side, because blade fuses are only rated to 32 V. Lights feed: headlight + rear bar ~75 W at 12 V = ~6.3 A, so a 10 A blade on the 12 V output.
 - Converter is OK, so I don't need to buy a new one.
