@@ -18,6 +18,7 @@
 - Fuse holder wired (photo 20): red feed wire (ring lug on the far end) into the top of the ZYPV-32X, bottom of the holder to the DC-DC red In+. In-, Out- and yellow Out+ still free. Everything sitting on a plastic box lid. Fuse not in yet.
 - Only had yellow (4-6 mm²) ring terminals. Temporary bench fix: trimmed the thick wire's strands down to fit the barrel snugly (the circuit only carries ~1 A, on a 3 A fuse). To redo properly with the right-size terminal. First go had the yellow lug in the crimper's red (0.5-1.5 mm²) die (photo 21). Wrong die, moved to the yellow (4-6) die.
 - Yellow lug in the correct 4-6 die (photo 22), but closing the crimper fully didn't deform the barrel. Checking the crimper's ratchet/pressure adjustment and testing on a scrap terminal.
+- ~22:00: getting frustrated. Things weren't working, the crimper wasn't squashing the lug, and I couldn't find tools because the garage had been tidied and everything moved. Decided not to push on with 72 V wiring while frustrated and tired. Lesson: stop HV work when you're rushing, and keep a fixed tool layout (shadow board / labelled box) so tidying doesn't cost a session.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
