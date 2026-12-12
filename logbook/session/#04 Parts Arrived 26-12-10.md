@@ -51,6 +51,8 @@ Tonight went from properly frustrated to triumphant.
 
 **What I took from it:** the fear came from not trusting my own setup. The answer was a fuse sized to protect the wire, checking polarity and planning how to switch it off before switching on. Next time: a fixed tool layout so a tidy-up can't derail a session.
 
+At 23:32, once it was all back together, I felt accomplished and then straight away felt like I'd done nothing: changed a rotor, changed some pads, checked one converter. Writing down what actually got done is the fix for that feeling.
+
 ## Decisions made
 - Blade fuse kit (photo 02) is for the 12 V side only (after the DC-DC), never the 72 V side, because blade fuses are only rated to 32 V. Lights feed: headlight + rear bar ~75 W at 12 V = ~6.3 A, so a 10 A blade on the 12 V output.
 - Converter is OK, so I don't need to buy a new one.
