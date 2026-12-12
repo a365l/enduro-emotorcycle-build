@@ -13,6 +13,7 @@
 - Rotor change needs the wheel out: axle nuts off on the first side (photo 14), torque plate and washers on the axle flats. Doing the other side next.
 - Before pulling the wheel, photographed the motor cable routing for reassembly (photos 15-16). A zip tie at the axle exit pulls the cable away from the rotor so it doesn't get chewed again. The cable jacket next to the axle is already frayed from earlier rotor contact. Needs to go back exactly like this, and the jacket needs checking/sleeving.
 - Set up to measure pack voltage (photo 17): controller on a cardboard box, meter on V DC (black in COM, red in INPUT, 10A empty), measuring across the controller B+ and B- terminals. Baseline for the DC-DC test.
+- Fuse and holder labels (photo 18): Heschen HSPV-30, 3 A gPV, 1000 V DC, breaking capacity 33 kA, IEC 60269-6. DEWIN ZYPV-32X holder: 1000 V DC 32 A, wire range 18-8 AWG (1-10 mm²), terminal torque 2-2.5 Nm, "do not open under load". The fuse isn't polarised. My thin key/DC-DC wires may be under 18 AWG, so fold the strands or use a ferrule.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -51,3 +52,4 @@
 | 15 | [15-reassembly-ref-cable-zip-tie-at-axle.jpg](media/26-12-10/15-reassembly-ref-cable-zip-tie-at-axle.jpg) | Reassembly reference: motor cable leaving the axle, with the zip tie holding it away from the rotor. Frayed jacket visible at the exit. |
 | 16 | [16-reassembly-ref-cable-routing-away-from-rotor.jpg](media/26-12-10/16-reassembly-ref-cable-routing-away-from-rotor.jpg) | Reassembly reference from below: cable loop routed away from the rotor, torque plate and axle on the dropout. |
 | 17 | [17-bench-setup-pack-voltage-measurement.jpg](media/26-12-10/17-bench-setup-pack-voltage-measurement.jpg) | Bench setup for the pack voltage check: Fardriver on a cardboard box with B+/B- connected, meter set to DC V. Wheel out of the bike. |
+| 18 | [18-heschen-3a-gpv-and-zypv32x-holder-labels.jpg](media/26-12-10/18-heschen-3a-gpv-and-zypv32x-holder-labels.jpg) | Heschen HSPV-30 3 A gPV 1000 V DC fuse next to the open ZYPV-32X holder showing its ratings (18-8 AWG, 2-2.5 Nm, do not open under load). |
