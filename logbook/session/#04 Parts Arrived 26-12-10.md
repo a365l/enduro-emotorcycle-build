@@ -24,6 +24,7 @@
 - Powered up: main XT90 plugged in with the fuse in (photo 25). No smoke, no smell, fuse held. Next: meter on the DC-DC output.
 - **DC-DC test PASSED (photo 27): 12.29 V DC on the output** (yellow Out+ to black Out-), with no load, fed from the pack through the 3 A gPV fuse. No heat, no smell, fuse intact. The converter isn't shorted and regulates properly. That closes FL-010 for no-load. Next: test it under load with the lights.
 - Back to brakes after the DC-DC test: wheel out on the floor (rim marked 1.60x19), old wavy rotor still on, rotor bolts loosened (photo 28).
+- Old rotor off (photo 29). The hub mounting face is dirty with grime and old residue, so clean it before the new rotor goes on. There's one spacer between the rotor and the hub. It sets where the rotor sits in the caliper, so it matters for the clearance problem (FL-006). Measure its thickness and put it back the same for now, so the new rotor starts from the same baseline.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -88,3 +89,4 @@ Tonight went from properly frustrated to triumphant.
 | 26 | [26-dcdc-test-powered-overview.jpg](media/26-12-10/26-dcdc-test-powered-overview.jpg) | Overview of the powered test: battery XT90 connected, harness on the controller, DC-DC with yellow Out+ and black Out- free for the meter. |
 | 27 | [27-dcdc-output-12-29v-pass.jpg](media/26-12-10/27-dcdc-output-12-29v-pass.jpg) | **Pass:** meter on V DC reading 12.29 V across the DC-DC output (red probe on yellow Out+, black on Out-). No load, fed through the 3 A gPV fuse from the pack. |
 | 28 | [28-wheel-out-old-rotor-bolts-loosened.jpg](media/26-12-10/28-wheel-out-old-rotor-bolts-loosened.jpg) | Rear wheel out (QS205 hub, 1.60x19 rim) with the old wavy rotor still fitted, bolts loosened. Motor cable coming out of the axle. |
+| 29 | [29-old-rotor-off-hub-face-dirty.jpg](media/26-12-10/29-old-rotor-off-hub-face-dirty.jpg) | Old wavy rotor lifted off the QS205 hub. Dirty hub mounting face and bolt holes. One spacer found between the rotor and the hub. |
