@@ -12,6 +12,7 @@
 - Thread confirmed M6. Adapter off with its bolt stacks laid out (photo 13). The two stacks don't look the same: the top bolt has a white washer plus a grey washer before the standoff, the bottom bolt only a grey washer. If those washers sit between the frame plate and the standoff, they set how far out the adapter sits, and different stacks top and bottom would tilt the adapter relative to the rotor. Hypothesis for the rotor clearance (FL-006). Need to confirm the order on the bike and measure each standoff + washer stack.
 - Rotor change needs the wheel out: axle nuts off on the first side (photo 14), torque plate and washers on the axle flats. Doing the other side next.
 - Before pulling the wheel, photographed the motor cable routing for reassembly (photos 15-16). A zip tie at the axle exit pulls the cable away from the rotor so it doesn't get chewed again. The cable jacket next to the axle is already frayed from earlier rotor contact. Needs to go back exactly like this, and the jacket needs checking/sleeving.
+- Set up to measure pack voltage (photo 17): controller on a cardboard box, meter on V DC (black in COM, red in INPUT, 10A empty), measuring across the controller B+ and B- terminals. Baseline for the DC-DC test.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -49,3 +50,4 @@
 | 14 | [14-axle-nuts-off-non-rotor-side.jpg](media/26-12-10/14-axle-nuts-off-non-rotor-side.jpg) | Axle nuts off one side of the QS205 hub. Torque plate on the axle flats in the dropout, nuts and adapter parts on the cardboard. |
 | 15 | [15-reassembly-ref-cable-zip-tie-at-axle.jpg](media/26-12-10/15-reassembly-ref-cable-zip-tie-at-axle.jpg) | Reassembly reference: motor cable leaving the axle, with the zip tie holding it away from the rotor. Frayed jacket visible at the exit. |
 | 16 | [16-reassembly-ref-cable-routing-away-from-rotor.jpg](media/26-12-10/16-reassembly-ref-cable-routing-away-from-rotor.jpg) | Reassembly reference from below: cable loop routed away from the rotor, torque plate and axle on the dropout. |
+| 17 | [17-bench-setup-pack-voltage-measurement.jpg](media/26-12-10/17-bench-setup-pack-voltage-measurement.jpg) | Bench setup for the pack voltage check: Fardriver on a cardboard box with B+/B- connected, meter set to DC V. Wheel out of the bike. |
