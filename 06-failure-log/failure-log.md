@@ -176,6 +176,8 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 **Retest result:** Holding under a firm pull. To redo/reinforce before road use.
 
+**Recurrence 12/12/2026:** the ignition wire fell out of its crimp again while I was working on the bench (Session 04 photo 37). The ignition feed is safety-critical: if it drops out while riding, the bike cuts out, and an intermittent contact could make it stutter. The earlier fix (folded strands, stamped crimper) isn't good enough. **Fix:** redo it with a correctly sized red (0.5-1.5 mm²) terminal crimped with the Aongray ratchet crimper (after checking its pressure adjustment), strands folded to fill the barrel, tug-tested, and heat-shrink for strain relief. Not riding until this is done.
+
 **Lesson:** Match wire gauge to terminal size.
 
 ---
