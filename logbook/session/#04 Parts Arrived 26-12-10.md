@@ -27,6 +27,7 @@
 - Old rotor off (photo 29). The hub mounting face is dirty with grime and old residue, so clean it before the new rotor goes on. There's one spacer between the rotor and the hub. It sets where the rotor sits in the caliper, so it matters for the clearance problem (FL-006). Measure its thickness and put it back the same for now, so the new rotor starts from the same baseline.
 - New rotor markings (photo 32): SM-RT66-M, Ø180, ROTATION arrow, Min. TH = 1.5 mm (replace below 1.5 mm).
 - Rotor bolt bag (photo 33): 6 Torx rotor bolts with blue pre-applied threadlock (no extra Loctite needed) plus lock plates (each plate covers two adjacent bolts; bend the tabs up against the bolt heads after torquing). Shimano rotor bolt torque 2-4 Nm.
+- New SM-RT66 going on the hub (photo 34): first lock plate fitted with "TOP" facing out under two bolts. The motor cable leaves the axle and runs over the rotor face, so the zip tie needs to hold it clear of the spinning rotor (the cable is stationary, the rotor turns with the hub).
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -96,3 +97,4 @@ Tonight went from properly frustrated to triumphant.
 | 31 | [31-new-sm-rt66-rotor-unboxed.jpg](media/26-12-10/31-new-sm-rt66-rotor-unboxed.jpg) | New Shimano SM-RT66 180 mm rotor out of the box, orange rotation arrow visible. Wheel on the floor behind. |
 | 32 | [32-sm-rt66-markings-180-min-1-5-rotation.jpg](media/26-12-10/32-sm-rt66-markings-180-min-1-5-rotation.jpg) | New rotor close-up: SM-RT66-M, Ø180, rotation arrow, Min. TH = 1.5. |
 | 33 | [33-sm-rt66-bolts-and-lock-plates.jpg](media/26-12-10/33-sm-rt66-bolts-and-lock-plates.jpg) | SM-RT66 hardware bag: lock plates at the top, Torx rotor bolts with blue pre-applied threadlock at the bottom. |
+| 34 | [34-new-rotor-on-hub-lock-plate-top.jpg](media/26-12-10/34-new-rotor-on-hub-lock-plate-top.jpg) | New SM-RT66 on the QS205 hub, first lock plate ("TOP" side up) under two Torx bolts. Motor cable exits the axle right over the rotor. |
