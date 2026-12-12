@@ -1,4 +1,5 @@
 # Session 04 - 10/12/26 - Parts Arrived
+- Time in the garage (12/12): about 20:20 to 23:35, so roughly 3 h 15 min hands-on. Start time is taken from my first photo of the evening.
 - Phase 3, waiting on parts before fitting brakes, fuses and pegs
 
 ## What I did

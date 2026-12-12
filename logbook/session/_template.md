@@ -1,4 +1,5 @@
 # Session NN - DD/MM/YY - Title
+- Time: start HH:MM to finish HH:MM (total h min)
 - Phase, context
 
 ## What I did
