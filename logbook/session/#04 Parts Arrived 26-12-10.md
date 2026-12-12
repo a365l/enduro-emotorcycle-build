@@ -16,6 +16,8 @@
 - Fuse and holder labels (photo 18): Heschen HSPV-30, 3 A gPV, 1000 V DC, breaking capacity 33 kA, IEC 60269-6. DEWIN ZYPV-32X holder: 1000 V DC 32 A, wire range 18-8 AWG (1-10 mm²), terminal torque 2-2.5 Nm, "do not open under load". The fuse isn't polarised. My thin key/DC-DC wires may be under 18 AWG, so fold the strands or use a ferrule.
 - Started the fused DC-DC test wiring: stripping the red feed wire for the fuse holder with a utility knife (photo 19). Main XT unplugged while wiring.
 - Fuse holder wired (photo 20): red feed wire (ring lug on the far end) into the top of the ZYPV-32X, bottom of the holder to the DC-DC red In+. In-, Out- and yellow Out+ still free. Everything sitting on a plastic box lid. Fuse not in yet.
+- Only had yellow (4-6 mm²) ring terminals. Temporary bench fix: trimmed the thick wire's strands down to fit the barrel snugly (the circuit only carries ~1 A, on a 3 A fuse). To redo properly with the right-size terminal. First go had the yellow lug in the crimper's red (0.5-1.5 mm²) die (photo 21). Wrong die, moved to the yellow (4-6) die.
+- Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -28,6 +30,8 @@
 
 ## Blockers / open questions
 - Peg bolts not here yet.
+- Need a red/blue/yellow insulated ring terminal kit for proper crimps on thin wires.
+- No main fuse on the battery line (BMS only).
 
 ## Next session
 - Old pads out and photographed (FL-004 evidence), measure old rotor, fit new rotor + pads (Loctite on rotor bolts, no grease), check clearance (FL-006), bed in.
@@ -57,3 +61,4 @@
 | 18 | [18-heschen-3a-gpv-and-zypv32x-holder-labels.jpg](media/26-12-10/18-heschen-3a-gpv-and-zypv32x-holder-labels.jpg) | Heschen HSPV-30 3 A gPV 1000 V DC fuse next to the open ZYPV-32X holder showing its ratings (18-8 AWG, 2-2.5 Nm, do not open under load). |
 | 19 | [19-stripping-wire-for-fuse-holder.jpg](media/26-12-10/19-stripping-wire-for-fuse-holder.jpg) | Stripping the red feed wire for the fuse holder. Controller on the box behind with the main XT unplugged. |
 | 20 | [20-dcdc-fuse-holder-wired-input-side.jpg](media/26-12-10/20-dcdc-fuse-holder-wired-input-side.jpg) | Fused DC-DC test wiring: red feed into the top of the fuse holder, bottom of the holder to the DC-DC red In+. Two blacks and the yellow output still free. Meter ready. |
+| 21 | [21-crimper-yellow-lug-in-wrong-die.jpg](media/26-12-10/21-crimper-yellow-lug-in-wrong-die.jpg) | Aongray crimper with a yellow ring terminal sitting in the top (red, 0.5-1.5 mm²) die. Wrong die; yellow goes in the bottom 4-6 die. |
