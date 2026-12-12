@@ -19,6 +19,7 @@
 - Only had yellow (4-6 mm²) ring terminals. Temporary bench fix: trimmed the thick wire's strands down to fit the barrel snugly (the circuit only carries ~1 A, on a 3 A fuse). To redo properly with the right-size terminal. First go had the yellow lug in the crimper's red (0.5-1.5 mm²) die (photo 21). Wrong die, moved to the yellow (4-6) die.
 - Yellow lug in the correct 4-6 die (photo 22), but closing the crimper fully didn't deform the barrel. Checking the crimper's ratchet/pressure adjustment and testing on a scrap terminal.
 - ~22:00: getting frustrated. Things weren't working, the crimper wasn't squashing the lug, and I couldn't find tools because the garage had been tidied and everything moved. Decided not to push on with 72 V wiring while frustrated and tired. Lesson: stop HV work when you're rushing, and keep a fixed tool layout (shadow board / labelled box) so tidying doesn't cost a session.
+- Found my old crimper (US.PRO 6813) and finished the test harness (photo 23): red feed with a ring lug for B+ into the fuse holder, then to DC-DC In+. DC-DC In- extended with a yellow butt splice to a black lead with a ring lug for B-. Out+ (yellow) and Out- (black) left free for the meter.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -65,3 +66,4 @@
 | 20 | [20-dcdc-fuse-holder-wired-input-side.jpg](media/26-12-10/20-dcdc-fuse-holder-wired-input-side.jpg) | Fused DC-DC test wiring: red feed into the top of the fuse holder, bottom of the holder to the DC-DC red In+. Two blacks and the yellow output still free. Meter ready. |
 | 21 | [21-crimper-yellow-lug-in-wrong-die.jpg](media/26-12-10/21-crimper-yellow-lug-in-wrong-die.jpg) | Aongray crimper with a yellow ring terminal sitting in the top (red, 0.5-1.5 mm²) die. Wrong die; yellow goes in the bottom 4-6 die. |
 | 22 | [22-yellow-lug-in-4-6-die-not-crimping.jpg](media/26-12-10/22-yellow-lug-in-4-6-die-not-crimping.jpg) | Yellow ring terminal in the 4-6 mm² die. Crimper closed but the barrel wasn't squashed. Investigating. |
+| 23 | [23-dcdc-test-harness-ring-lugs-ready.jpg](media/26-12-10/23-dcdc-test-harness-ring-lugs-ready.jpg) | Finished DC-DC test harness: red ring lug (to B+) through the fuse holder to In+, In- butt-spliced to a black ring lug (to B-), yellow Out+ and black Out- free for the meter. US.PRO crimper used. |
