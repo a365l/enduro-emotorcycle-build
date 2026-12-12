@@ -39,4 +39,4 @@ Status: **Live** = in progress, **Ready** = solved, retested and evidenced.
 - **Dead-on-arrival controller caught with a 10-second continuity check** before it went near a 100 A pack (FL-002)
 - **Controller bottleneck:** the 80 A controller was the limit, not the 100 A battery (FL-003)
 - **Runaway throttle:** a safety issue, found, investigated and closed with evidence (FL-007, once solved)
-- **DC-DC "dead" misdiagnosis:** checking units and probe contact before condemning a part (FL-010)
+- **DC-DC "dead" misdiagnosis → first fused 72 V test (CLOSED 12/12/26):** nearly binned a good converter over a misread meter. Proved it healthy with a continuity check, then a fused, no-load power test: 12.29 V out (FL-010). Also the personal side: frustrated (tools moved, crimper not cooperating), scared to plug 72 V into my own wiring, worked through it with a fuse sized to the wire, polarity checks and a planned off switch, then success. Good for "tell me about a time you overcame a setback" and for safety mindset.
