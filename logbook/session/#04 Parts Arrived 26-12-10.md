@@ -7,6 +7,7 @@
 - 12/12: pegs arrived. Fitted the grip pins to both (photo 03). Started taking the adapter off one peg: socket and extension through the platform onto the adapter bolt head (photo 04).
 - Adapters off. Mock-up fit of both pegs on the empty BB shell with a short bolt (photos 05-06): square washer on the shell face, peg end against it, round washer and bolt head inside the platform. The pegs sit out sideways like normal moto pegs. Not clamped yet, just checking position and clearance.
 - DC-DC label (photo 07): VGEPS Y2-T721230, 360 W, IN 60/72 V (18-90 V), OUT 12 V 30 A max. Wires left to right match the label: red = In+, black = In-, black = Out-, yellow = Out+. 90 V max input is above my full-charge ~84 V, so it's in range. My load (~75 W) is about 1 A in at 72 V, so the 3 A gPV input fuse is fine.
+- Brakes started: caliper off the adapter (photo 09). Next taking off the adapter, washers and standoffs (photo 10). The mount stack has white washers between the bolt heads and the adapter, which look like nylon/plastic. Hypothesis: a plastic washer in a clamped joint can creep and lose preload, which could be part of the caliper flex (FL-005). Check what they are and swap for steel.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -36,3 +37,5 @@
 | 06 | [06-peg-mock-up-fit-square-washer-on-shell.jpg](media/26-12-10/06-peg-mock-up-fit-square-washer-on-shell.jpg) | Mock-up from the other side: square washer between the shell face and the peg end, short temporary bolt and round washer inside the platform. |
 | 07 | [07-dcdc-label-vgeps-y2-t721230.jpg](media/26-12-10/07-dcdc-label-vgeps-y2-t721230.jpg) | DC-DC converter label: VGEPS Y2-T721230, 60/72 V in (18-90 V), 12 V 30 A out; wires red In+, black In-, black Out-, yellow Out+. |
 | 08 | [08-kit-laid-out-rotor-pads-fuses-holders.jpg](media/26-12-10/08-kit-laid-out-rotor-pads-fuses-holders.jpg) | Everything laid out: Shimano SM-RT66 180mm rotor, BP-D02S-MX sintered pads, Heschen 3A gPV 10x38 fuses, DEWIN ZYPV-32X holders, Aongray crimper, blade fuse kit, DC-DC. |
+| 09 | [09-caliper-off-mount-bolts-out.jpg](media/26-12-10/09-caliper-off-mount-bolts-out.jpg) | Caliper unbolted from the adapter, the two mount bolts in hand. Adapter on its standoffs behind it. |
+| 10 | [10-adapter-standoffs-white-washers.jpg](media/26-12-10/10-adapter-standoffs-white-washers.jpg) | Adapter on its standoffs, with white (possibly plastic) washers under the bolt heads. Rotor and hub behind. |
