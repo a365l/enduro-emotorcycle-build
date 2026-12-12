@@ -28,6 +28,7 @@
 - New rotor markings (photo 32): SM-RT66-M, Ø180, ROTATION arrow, Min. TH = 1.5 mm (replace below 1.5 mm).
 - Rotor bolt bag (photo 33): 6 Torx rotor bolts with blue pre-applied threadlock (no extra Loctite needed) plus lock plates (each plate covers two adjacent bolts; bend the tabs up against the bolt heads after torquing). Shimano rotor bolt torque 2-4 Nm.
 - New SM-RT66 going on the hub (photo 34): first lock plate fitted with "TOP" facing out under two bolts. The motor cable leaves the axle and runs over the rotor face, so the zip tie needs to hold it clear of the spinning rotor (the cable is stationary, the rotor turns with the hub).
+- New rotor fitted to the wheel (photo 36). Wheel ready to go back in. Adapter, standoffs and bolts laid out on the cardboard.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -99,3 +100,4 @@ Tonight went from properly frustrated to triumphant.
 | 33 | [33-sm-rt66-bolts-and-lock-plates.jpg](media/26-12-10/33-sm-rt66-bolts-and-lock-plates.jpg) | SM-RT66 hardware bag: lock plates at the top, Torx rotor bolts with blue pre-applied threadlock at the bottom. |
 | 34 | [34-new-rotor-on-hub-lock-plate-top.jpg](media/26-12-10/34-new-rotor-on-hub-lock-plate-top.jpg) | New SM-RT66 on the QS205 hub, first lock plate ("TOP" side up) under two Torx bolts. Motor cable exits the axle right over the rotor. |
 | 35 | [35-new-rotor-all-six-bolts-lock-plates.jpg](media/26-12-10/35-new-rotor-all-six-bolts-lock-plates.jpg) | New SM-RT66 fitted: all six new Torx bolts in, three lock plates fitted. Rotation arrow on the right. |
+| 36 | [36-wheel-ready-new-rotor-adapter-parts.jpg](media/26-12-10/36-wheel-ready-new-rotor-adapter-parts.jpg) | Rear wheel with the new SM-RT66 fitted, ready to go back in. Adapter and mount hardware on the cardboard. |
