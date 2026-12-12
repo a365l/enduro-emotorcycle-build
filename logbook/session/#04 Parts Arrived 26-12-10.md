@@ -91,3 +91,4 @@ Tonight went from properly frustrated to triumphant.
 | 28 | [28-wheel-out-old-rotor-bolts-loosened.jpg](media/26-12-10/28-wheel-out-old-rotor-bolts-loosened.jpg) | Rear wheel out (QS205 hub, 1.60x19 rim) with the old wavy rotor still fitted, bolts loosened. Motor cable coming out of the axle. |
 | 29 | [29-old-rotor-off-hub-face-dirty.jpg](media/26-12-10/29-old-rotor-off-hub-face-dirty.jpg) | Old wavy rotor lifted off the QS205 hub. Dirty hub mounting face and bolt holes. One spacer found between the rotor and the hub. |
 | 30 | [30-old-rotor-vs-new-sm-rt66-box.jpg](media/26-12-10/30-old-rotor-vs-new-sm-rt66-box.jpg) | Old wavy rotor next to the new Shimano SM-RT66 180 mm (still boxed). The old braking track is discoloured. |
+| 31 | [31-new-sm-rt66-rotor-unboxed.jpg](media/26-12-10/31-new-sm-rt66-rotor-unboxed.jpg) | New Shimano SM-RT66 180 mm rotor out of the box, orange rotation arrow visible. Wheel on the floor behind. |
