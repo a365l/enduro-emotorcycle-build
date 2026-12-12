@@ -35,3 +35,4 @@
 | 05 | [05-peg-mock-up-fit-side-a.jpg](media/26-12-10/05-peg-mock-up-fit-side-a.jpg) | Mock-up: peg held on the BB shell, bolt head and washer inside the platform, peg sticking out sideways. |
 | 06 | [06-peg-mock-up-fit-square-washer-on-shell.jpg](media/26-12-10/06-peg-mock-up-fit-square-washer-on-shell.jpg) | Mock-up from the other side: square washer between the shell face and the peg end, short temporary bolt and round washer inside the platform. |
 | 07 | [07-dcdc-label-vgeps-y2-t721230.jpg](media/26-12-10/07-dcdc-label-vgeps-y2-t721230.jpg) | DC-DC converter label: VGEPS Y2-T721230, 60/72 V in (18-90 V), 12 V 30 A out; wires red In+, black In-, black Out-, yellow Out+. |
+| 08 | [08-kit-laid-out-rotor-pads-fuses-holders.jpg](media/26-12-10/08-kit-laid-out-rotor-pads-fuses-holders.jpg) | Everything laid out: Shimano SM-RT66 180mm rotor, BP-D02S-MX sintered pads, Heschen 3A gPV 10x38 fuses, DEWIN ZYPV-32X holders, Aongray crimper, blade fuse kit, DC-DC. |
