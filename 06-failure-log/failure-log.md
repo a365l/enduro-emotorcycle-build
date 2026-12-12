@@ -85,6 +85,8 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 ---
 
+
+**12/12/2026 update:** old pads removed and photographed (`../logbook/session/media/26-12-10/43-old-pads-out-spring-split-pin.jpg`). New Shimano BP-D02S-MX sintered pads and a new SM-RT66 rotor fitted, hub face cleaned. Retest still needed: bed in, then hard stops with no smoke = fix confirmed. Need a close-up of the old friction surfaces to judge contamination properly (still a hypothesis until then).
 ## FL-005 - 21/11/2026 - Rear caliper flexing 1-2 mm
 
 **Phase:** 3
