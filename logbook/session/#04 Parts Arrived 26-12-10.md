@@ -36,6 +36,7 @@
 - Old pads out (photo 43): two pads, pad spring and split pin laid out next to the new BP-D02S-MX box (photo 44). The pad shape matches the box. This is the FL-004 evidence. Still want a close-up, well-lit shot of the friction surfaces to judge contamination/glazing properly.
 - New vs old pads side by side (photo 45): the new BP-D02S-MX are bronze-coloured sintered metal on clean backing plates, with a new split pin. The old pads are much darker. That could be contamination/glazing, or just a different compound (resin). Can't confirm which from the photo alone.
 - New pads fitted into the caliper with the pin and split pin (photo 46). My hands were greasy from the wheel job while I was handling them, so if braking is weak after bed-in, pad contamination from tonight is a possible cause and needs ruling out separately from FL-004.
+- Put the caliper over the new rotor without bolting it on and squeezed the lever (photo 47). Lever felt firm. That only shows the hydraulics push the pads onto the disc. It isn't a braking test, since nothing is reacting the torque yet.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -120,3 +121,4 @@ Tonight went from properly frustrated to triumphant.
 | 44 | [44-new-bp-d02s-mx-pads-caliper-empty.jpg](media/26-12-10/44-new-bp-d02s-mx-pads-caliper-empty.jpg) | New Shimano BP-D02S-MX metal pads, with the empty caliper and new rotor behind. |
 | 45 | [45-new-sintered-vs-old-pads.jpg](media/26-12-10/45-new-sintered-vs-old-pads.jpg) | New BP-D02S-MX sintered pads (bronze, top) with a new split pin, next to the old dark pads, old spring and old split pin (bottom). |
 | 46 | [46-new-pads-in-caliper-ready-to-mount.jpg](media/26-12-10/46-new-pads-in-caliper-ready-to-mount.jpg) | New pads fitted in the caliper, held next to the new rotor and the adapter, ready to mount. |
+| 47 | [47-caliper-on-rotor-unbolted-squeeze-test.jpg](media/26-12-10/47-caliper-on-rotor-unbolted-squeeze-test.jpg) | Caliper with new pads sitting over the new rotor, not bolted, lever squeeze test. Motor cable loops below the rotor and still needs tying clear. |
