@@ -23,6 +23,7 @@
 - Test harness bolted on (photo 24): red ring lug stacked on the controller B+ (temporary, terminal cover off), black ring lug on B-. Fuse holder and DC-DC taped to the cardboard. Main XT unplugged until ready.
 - Powered up: main XT90 plugged in with the fuse in (photo 25). No smoke, no smell, fuse held. Next: meter on the DC-DC output.
 - **DC-DC test PASSED (photo 27): 12.29 V DC on the output** (yellow Out+ to black Out-), with no load, fed from the pack through the 3 A gPV fuse. No heat, no smell, fuse intact. The converter isn't shorted and regulates properly. That closes FL-010 for no-load. Next: test it under load with the lights.
+- Back to brakes after the DC-DC test: wheel out on the floor (rim marked 1.60x19), old wavy rotor still on, rotor bolts loosened (photo 28).
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -86,3 +87,4 @@ Tonight went from properly frustrated to triumphant.
 | 25 | [25-dcdc-test-powered-xt-connected.jpg](media/26-12-10/25-dcdc-test-powered-xt-connected.jpg) | Main XT90 connected, the DC-DC fed through the 3 A gPV fuse from B+/B-. Nothing on the output. No smoke, fuse intact. |
 | 26 | [26-dcdc-test-powered-overview.jpg](media/26-12-10/26-dcdc-test-powered-overview.jpg) | Overview of the powered test: battery XT90 connected, harness on the controller, DC-DC with yellow Out+ and black Out- free for the meter. |
 | 27 | [27-dcdc-output-12-29v-pass.jpg](media/26-12-10/27-dcdc-output-12-29v-pass.jpg) | **Pass:** meter on V DC reading 12.29 V across the DC-DC output (red probe on yellow Out+, black on Out-). No load, fed through the 3 A gPV fuse from the pack. |
+| 28 | [28-wheel-out-old-rotor-bolts-loosened.jpg](media/26-12-10/28-wheel-out-old-rotor-bolts-loosened.jpg) | Rear wheel out (QS205 hub, 1.60x19 rim) with the old wavy rotor still fitted, bolts loosened. Motor cable coming out of the axle. |
