@@ -10,6 +10,7 @@
 - Brakes started: caliper off the adapter (photo 09). Next taking off the adapter, washers and standoffs (photo 10). The mount stack has white washers between the bolt heads and the adapter, which look like nylon/plastic. Hypothesis: a plastic washer in a clamped joint can creep and lose preload, which could be part of the caliper flex (FL-005). Check what they are and swap for steel.
 - Adapter mount bolt measured (photos 11-12): pan-head slotted screw, about 33 mm under the head, with a ~3 mm white washer under the head that I'd added to stop the tip poking out towards the rotor. Plan: swap for a socket cap screw ~3 mm shorter (about 30 mm), with no plastic washer. Thread size to confirm (expect M6).
 - Thread confirmed M6. Adapter off with its bolt stacks laid out (photo 13). The two stacks don't look the same: the top bolt has a white washer plus a grey washer before the standoff, the bottom bolt only a grey washer. If those washers sit between the frame plate and the standoff, they set how far out the adapter sits, and different stacks top and bottom would tilt the adapter relative to the rotor. Hypothesis for the rotor clearance (FL-006). Need to confirm the order on the bike and measure each standoff + washer stack.
+- Rotor change needs the wheel out: axle nuts off on the first side (photo 14), torque plate and washers on the axle flats. Doing the other side next.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -44,3 +45,4 @@
 | 11 | [11-adapter-bolt-and-white-washer.jpg](media/26-12-10/11-adapter-bolt-and-white-washer.jpg) | One of the adapter mount bolts and the white washer from under its head. |
 | 12 | [12-adapter-bolt-measured-33mm.jpg](media/26-12-10/12-adapter-bolt-measured-33mm.jpg) | Same bolt with the washer, against the tape: about 33 mm of shank under the head. |
 | 13 | [13-adapter-off-stack-laid-out.jpg](media/26-12-10/13-adapter-off-stack-laid-out.jpg) | Adapter removed with both bolt stacks: top = bolt, white washer, grey washer, standoff; bottom = bolt, grey washer, standoff. The stacks differ. |
+| 14 | [14-axle-nuts-off-non-rotor-side.jpg](media/26-12-10/14-axle-nuts-off-non-rotor-side.jpg) | Axle nuts off one side of the QS205 hub. Torque plate on the axle flats in the dropout, nuts and adapter parts on the cardboard. |
