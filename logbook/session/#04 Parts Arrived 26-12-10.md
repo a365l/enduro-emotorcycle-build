@@ -8,6 +8,7 @@
 - Adapters off. Mock-up fit of both pegs on the empty BB shell with a short bolt (photos 05-06): square washer on the shell face, peg end against it, round washer and bolt head inside the platform. The pegs sit out sideways like normal moto pegs. Not clamped yet, just checking position and clearance.
 - DC-DC label (photo 07): VGEPS Y2-T721230, 360 W, IN 60/72 V (18-90 V), OUT 12 V 30 A max. Wires left to right match the label: red = In+, black = In-, black = Out-, yellow = Out+. 90 V max input is above my full-charge ~84 V, so it's in range. My load (~75 W) is about 1 A in at 72 V, so the 3 A gPV input fuse is fine.
 - Brakes started: caliper off the adapter (photo 09). Next taking off the adapter, washers and standoffs (photo 10). The mount stack has white washers between the bolt heads and the adapter, which look like nylon/plastic. Hypothesis: a plastic washer in a clamped joint can creep and lose preload, which could be part of the caliper flex (FL-005). Check what they are and swap for steel.
+- Adapter mount bolt measured (photos 11-12): pan-head slotted screw, about 33 mm under the head, with a ~3 mm white washer under the head that I'd added to stop the tip poking out towards the rotor. Plan: swap for a socket cap screw ~3 mm shorter (about 30 mm), with no plastic washer. Thread size to confirm (expect M6).
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -39,3 +40,5 @@
 | 08 | [08-kit-laid-out-rotor-pads-fuses-holders.jpg](media/26-12-10/08-kit-laid-out-rotor-pads-fuses-holders.jpg) | Everything laid out: Shimano SM-RT66 180mm rotor, BP-D02S-MX sintered pads, Heschen 3A gPV 10x38 fuses, DEWIN ZYPV-32X holders, Aongray crimper, blade fuse kit, DC-DC. |
 | 09 | [09-caliper-off-mount-bolts-out.jpg](media/26-12-10/09-caliper-off-mount-bolts-out.jpg) | Caliper unbolted from the adapter, the two mount bolts in hand. Adapter on its standoffs behind it. |
 | 10 | [10-adapter-standoffs-white-washers.jpg](media/26-12-10/10-adapter-standoffs-white-washers.jpg) | Adapter on its standoffs, with white (possibly plastic) washers under the bolt heads. Rotor and hub behind. |
+| 11 | [11-adapter-bolt-and-white-washer.jpg](media/26-12-10/11-adapter-bolt-and-white-washer.jpg) | One of the adapter mount bolts and the white washer from under its head. |
+| 12 | [12-adapter-bolt-measured-33mm.jpg](media/26-12-10/12-adapter-bolt-measured-33mm.jpg) | Same bolt with the washer, against the tape: about 33 mm of shank under the head. |
