@@ -17,6 +17,7 @@
 - Started the fused DC-DC test wiring: stripping the red feed wire for the fuse holder with a utility knife (photo 19). Main XT unplugged while wiring.
 - Fuse holder wired (photo 20): red feed wire (ring lug on the far end) into the top of the ZYPV-32X, bottom of the holder to the DC-DC red In+. In-, Out- and yellow Out+ still free. Everything sitting on a plastic box lid. Fuse not in yet.
 - Only had yellow (4-6 mm²) ring terminals. Temporary bench fix: trimmed the thick wire's strands down to fit the barrel snugly (the circuit only carries ~1 A, on a 3 A fuse). To redo properly with the right-size terminal. First go had the yellow lug in the crimper's red (0.5-1.5 mm²) die (photo 21). Wrong die, moved to the yellow (4-6) die.
+- Yellow lug in the correct 4-6 die (photo 22), but closing the crimper fully didn't deform the barrel. Checking the crimper's ratchet/pressure adjustment and testing on a scrap terminal.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -62,3 +63,4 @@
 | 19 | [19-stripping-wire-for-fuse-holder.jpg](media/26-12-10/19-stripping-wire-for-fuse-holder.jpg) | Stripping the red feed wire for the fuse holder. Controller on the box behind with the main XT unplugged. |
 | 20 | [20-dcdc-fuse-holder-wired-input-side.jpg](media/26-12-10/20-dcdc-fuse-holder-wired-input-side.jpg) | Fused DC-DC test wiring: red feed into the top of the fuse holder, bottom of the holder to the DC-DC red In+. Two blacks and the yellow output still free. Meter ready. |
 | 21 | [21-crimper-yellow-lug-in-wrong-die.jpg](media/26-12-10/21-crimper-yellow-lug-in-wrong-die.jpg) | Aongray crimper with a yellow ring terminal sitting in the top (red, 0.5-1.5 mm²) die. Wrong die; yellow goes in the bottom 4-6 die. |
+| 22 | [22-yellow-lug-in-4-6-die-not-crimping.jpg](media/26-12-10/22-yellow-lug-in-4-6-die-not-crimping.jpg) | Yellow ring terminal in the 4-6 mm² die. Crimper closed but the barrel wasn't squashed. Investigating. |
