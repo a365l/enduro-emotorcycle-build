@@ -98,3 +98,4 @@ Tonight went from properly frustrated to triumphant.
 | 32 | [32-sm-rt66-markings-180-min-1-5-rotation.jpg](media/26-12-10/32-sm-rt66-markings-180-min-1-5-rotation.jpg) | New rotor close-up: SM-RT66-M, Ø180, rotation arrow, Min. TH = 1.5. |
 | 33 | [33-sm-rt66-bolts-and-lock-plates.jpg](media/26-12-10/33-sm-rt66-bolts-and-lock-plates.jpg) | SM-RT66 hardware bag: lock plates at the top, Torx rotor bolts with blue pre-applied threadlock at the bottom. |
 | 34 | [34-new-rotor-on-hub-lock-plate-top.jpg](media/26-12-10/34-new-rotor-on-hub-lock-plate-top.jpg) | New SM-RT66 on the QS205 hub, first lock plate ("TOP" side up) under two Torx bolts. Motor cable exits the axle right over the rotor. |
+| 35 | [35-new-rotor-all-six-bolts-lock-plates.jpg](media/26-12-10/35-new-rotor-all-six-bolts-lock-plates.jpg) | New SM-RT66 fitted: all six new Torx bolts in, three lock plates fitted. Rotation arrow on the right. |
