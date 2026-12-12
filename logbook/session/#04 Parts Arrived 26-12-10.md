@@ -25,6 +25,7 @@
 - **DC-DC test PASSED (photo 27): 12.29 V DC on the output** (yellow Out+ to black Out-), with no load, fed from the pack through the 3 A gPV fuse. No heat, no smell, fuse intact. The converter isn't shorted and regulates properly. That closes FL-010 for no-load. Next: test it under load with the lights.
 - Back to brakes after the DC-DC test: wheel out on the floor (rim marked 1.60x19), old wavy rotor still on, rotor bolts loosened (photo 28).
 - Old rotor off (photo 29). The hub mounting face is dirty with grime and old residue, so clean it before the new rotor goes on. There's one spacer between the rotor and the hub. It sets where the rotor sits in the caliper, so it matters for the clearance problem (FL-006). Measure its thickness and put it back the same for now, so the new rotor starts from the same baseline.
+- New rotor markings (photo 32): SM-RT66-M, Ø180, ROTATION arrow, Min. TH = 1.5 mm (replace below 1.5 mm).
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -92,3 +93,4 @@ Tonight went from properly frustrated to triumphant.
 | 29 | [29-old-rotor-off-hub-face-dirty.jpg](media/26-12-10/29-old-rotor-off-hub-face-dirty.jpg) | Old wavy rotor lifted off the QS205 hub. Dirty hub mounting face and bolt holes. One spacer found between the rotor and the hub. |
 | 30 | [30-old-rotor-vs-new-sm-rt66-box.jpg](media/26-12-10/30-old-rotor-vs-new-sm-rt66-box.jpg) | Old wavy rotor next to the new Shimano SM-RT66 180 mm (still boxed). The old braking track is discoloured. |
 | 31 | [31-new-sm-rt66-rotor-unboxed.jpg](media/26-12-10/31-new-sm-rt66-rotor-unboxed.jpg) | New Shimano SM-RT66 180 mm rotor out of the box, orange rotation arrow visible. Wheel on the floor behind. |
+| 32 | [32-sm-rt66-markings-180-min-1-5-rotation.jpg](media/26-12-10/32-sm-rt66-markings-180-min-1-5-rotation.jpg) | New rotor close-up: SM-RT66-M, Ø180, rotation arrow, Min. TH = 1.5. |
