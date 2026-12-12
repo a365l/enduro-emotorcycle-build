@@ -15,6 +15,7 @@
 - Set up to measure pack voltage (photo 17): controller on a cardboard box, meter on V DC (black in COM, red in INPUT, 10A empty), measuring across the controller B+ and B- terminals. Baseline for the DC-DC test.
 - Fuse and holder labels (photo 18): Heschen HSPV-30, 3 A gPV, 1000 V DC, breaking capacity 33 kA, IEC 60269-6. DEWIN ZYPV-32X holder: 1000 V DC 32 A, wire range 18-8 AWG (1-10 mm²), terminal torque 2-2.5 Nm, "do not open under load". The fuse isn't polarised. My thin key/DC-DC wires may be under 18 AWG, so fold the strands or use a ferrule.
 - Started the fused DC-DC test wiring: stripping the red feed wire for the fuse holder with a utility knife (photo 19). Main XT unplugged while wiring.
+- Fuse holder wired (photo 20): red feed wire (ring lug on the far end) into the top of the ZYPV-32X, bottom of the holder to the DC-DC red In+. In-, Out- and yellow Out+ still free. Everything sitting on a plastic box lid. Fuse not in yet.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -55,3 +56,4 @@
 | 17 | [17-bench-setup-pack-voltage-measurement.jpg](media/26-12-10/17-bench-setup-pack-voltage-measurement.jpg) | Bench setup for the pack voltage check: Fardriver on a cardboard box with B+/B- connected, meter set to DC V. Wheel out of the bike. |
 | 18 | [18-heschen-3a-gpv-and-zypv32x-holder-labels.jpg](media/26-12-10/18-heschen-3a-gpv-and-zypv32x-holder-labels.jpg) | Heschen HSPV-30 3 A gPV 1000 V DC fuse next to the open ZYPV-32X holder showing its ratings (18-8 AWG, 2-2.5 Nm, do not open under load). |
 | 19 | [19-stripping-wire-for-fuse-holder.jpg](media/26-12-10/19-stripping-wire-for-fuse-holder.jpg) | Stripping the red feed wire for the fuse holder. Controller on the box behind with the main XT unplugged. |
+| 20 | [20-dcdc-fuse-holder-wired-input-side.jpg](media/26-12-10/20-dcdc-fuse-holder-wired-input-side.jpg) | Fused DC-DC test wiring: red feed into the top of the fuse holder, bottom of the holder to the DC-DC red In+. Two blacks and the yellow output still free. Meter ready. |
