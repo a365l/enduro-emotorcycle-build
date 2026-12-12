@@ -5,6 +5,7 @@
 - 08/12: new rotor (Shimano SM-RT66 180mm) and D02S sintered pads arrived from Halfords.
 - 10/12: Amazon/eBay parts arrived: Aongray ratchet crimper, Bolatus 80pc blade fuse kit, Heschen 3A gPV 10x38 1000V DC fuses, DEWIN PV fuse holders (in the box), M8 x 25 washers. Photo 01.
 - 12/12: pegs arrived. Fitted the grip pins to both (photo 03). Started taking the adapter off one peg: socket and extension through the platform onto the adapter bolt head (photo 04).
+- Adapters off. Mock-up fit of both pegs on the empty BB shell with a short bolt (photos 05-06): square washer on the shell face, peg end against it, round washer and bolt head inside the platform. The pegs sit out sideways like normal moto pegs. Not clamped yet, just checking position and clearance.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -30,3 +31,5 @@
 | 02 | [02-blade-fuse-kit-12v-side-only.jpg](media/26-12-10/02-blade-fuse-kit-12v-side-only.jpg) | Bolatus 80pc blade fuse kit (standard + mini, 2-40 A). For the 12 V side only. |
 | 03 | [03-pegs-arrived-pins-fitted.jpg](media/26-12-10/03-pegs-arrived-pins-fitted.jpg) | Both CNC pegs with the grip pins fitted, Harley-style adapters still attached. |
 | 04 | [04-removing-peg-adapter-bolt-socket-inside-platform.jpg](media/26-12-10/04-removing-peg-adapter-bolt-socket-inside-platform.jpg) | Undoing the peg's adapter bolt with a socket and extension through the platform opening. The bolt runs along the peg into the adapter. |
+| 05 | [05-peg-mock-up-fit-side-a.jpg](media/26-12-10/05-peg-mock-up-fit-side-a.jpg) | Mock-up: peg held on the BB shell, bolt head and washer inside the platform, peg sticking out sideways. |
+| 06 | [06-peg-mock-up-fit-square-washer-on-shell.jpg](media/26-12-10/06-peg-mock-up-fit-square-washer-on-shell.jpg) | Mock-up from the other side: square washer between the shell face and the peg end, short temporary bolt and round washer inside the platform. |
