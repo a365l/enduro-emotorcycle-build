@@ -4,6 +4,7 @@
 ## What I did
 - 08/12: new rotor (Shimano SM-RT66 180mm) and D02S sintered pads arrived from Halfords.
 - 10/12: Amazon/eBay parts arrived: Aongray ratchet crimper, Bolatus 80pc blade fuse kit, Heschen 3A gPV 10x38 1000V DC fuses, DEWIN PV fuse holders (in the box), M8 x 25 washers. Photo 01.
+- 12/12: pegs arrived. Fitted the grip pins to both (photo 03). Adapters still on for now.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
@@ -27,3 +28,4 @@
 |---|---|---|
 | 01 | [01-parts-delivery-fuses-crimper-washers.jpg](media/26-12-10/01-parts-delivery-fuses-crimper-washers.jpg) | Delivery: ratchet crimper, 80pc blade fuses, Heschen gPV fuses, box with the DEWIN holders, M8 x 25 washers. |
 | 02 | [02-blade-fuse-kit-12v-side-only.jpg](media/26-12-10/02-blade-fuse-kit-12v-side-only.jpg) | Bolatus 80pc blade fuse kit (standard + mini, 2-40 A). For the 12 V side only. |
+| 03 | [03-pegs-arrived-pins-fitted.jpg](media/26-12-10/03-pegs-arrived-pins-fitted.jpg) | Both CNC pegs with the grip pins fitted, Harley-style adapters still attached. |
