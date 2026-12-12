@@ -22,11 +22,13 @@
 - Found my old crimper (US.PRO 6813) and finished the test harness (photo 23): red feed with a ring lug for B+ into the fuse holder, then to DC-DC In+. DC-DC In- extended with a yellow butt splice to a black lead with a ring lug for B-. Out+ (yellow) and Out- (black) left free for the meter.
 - Test harness bolted on (photo 24): red ring lug stacked on the controller B+ (temporary, terminal cover off), black ring lug on B-. Fuse holder and DC-DC taped to the cardboard. Main XT unplugged until ready.
 - Powered up: main XT90 plugged in with the fuse in (photo 25). No smoke, no smell, fuse held. Next: meter on the DC-DC output.
+- **DC-DC test PASSED (photo 27): 12.29 V DC on the output** (yellow Out+ to black Out-), with no load, fed from the pack through the 3 A gPV fuse. No heat, no smell, fuse intact. The converter isn't shorted and regulates properly. That closes FL-010 for no-load. Next: test it under load with the lights.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
 ## Decisions made
 - Blade fuse kit (photo 02) is for the 12 V side only (after the DC-DC), never the 72 V side, because blade fuses are only rated to 32 V. Lights feed: headlight + rear bar ~75 W at 12 V = ~6.3 A, so a 10 A blade on the 12 V output.
+- Converter is OK, so I don't need to buy a new one.
 - Order of work once everything's here: brakes first (safety), then fuses, then DC-DC powered test, then pegs.
 
 ## Related files
@@ -72,3 +74,4 @@
 | 24 | [24-dcdc-test-wired-to-controller-b-plus-b-minus.jpg](media/26-12-10/24-dcdc-test-wired-to-controller-b-plus-b-minus.jpg) | Test harness on the Fardriver: red test lug stacked on B+, black on B-, cover off. Fuse holder and DC-DC taped to the box. Main XT90 unplugged. Motor phases disconnected (wheel out). |
 | 25 | [25-dcdc-test-powered-xt-connected.jpg](media/26-12-10/25-dcdc-test-powered-xt-connected.jpg) | Main XT90 connected, the DC-DC fed through the 3 A gPV fuse from B+/B-. Nothing on the output. No smoke, fuse intact. |
 | 26 | [26-dcdc-test-powered-overview.jpg](media/26-12-10/26-dcdc-test-powered-overview.jpg) | Overview of the powered test: battery XT90 connected, harness on the controller, DC-DC with yellow Out+ and black Out- free for the meter. |
+| 27 | [27-dcdc-output-12-29v-pass.jpg](media/26-12-10/27-dcdc-output-12-29v-pass.jpg) | **Pass:** meter on V DC reading 12.29 V across the DC-DC output (red probe on yellow Out+, black on Out-). No load, fed through the 3 A gPV fuse from the pack. |

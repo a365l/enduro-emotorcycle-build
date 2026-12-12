@@ -180,7 +180,7 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 ---
 
-## FL-010 - 21/11/2026 - DC-DC converter misdiagnosed as shorted
+## FL-010 - 21/11/2026 - DC-DC converter misdiagnosed as shorted - CLOSED 12/12/2026 (no-load pass)
 
 **Phase:** 3
 
@@ -192,7 +192,7 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 **Fix:** Scrape tips clean, read the units on the display, confirm with diode mode, then a fused no-load power test (expect 12-14 V).
 
-**Retest result:** Resistance check passed. 03/12/2026 continuity check, unit unpowered: In+ to In- no beep, In+ to Out+ no beep, Out+ to Out- no beep, In- to Out- beeped (shared ground, normal on non-isolated converters). No dead short when off. Powered test PENDING. It can still fail once it's live, so the fused no-load test is still needed.
+**Retest result:** Resistance check passed. 03/12/2026 continuity check, unit unpowered: In+ to In- no beep, In+ to Out+ no beep, Out+ to Out- no beep, In- to Out- beeped (shared ground, normal on non-isolated converters). No dead short when off. 12/12/2026 fused no-load power test: fed from the pack (B+/B-) through a 3 A gPV 1000 V DC fuse in a DEWIN holder. **Output read 12.29 V DC** (photo `../logbook/session/media/26-12-10/27-dcdc-output-12-29v-pass.jpg`). No heat, no smell, fuse intact. **PASSED. The unit is healthy; the original "0 Ω, shorted" reading was a measurement error.** Still to do: test under load with the lights (12 V side fused with a 10 A blade).
 
 **Lesson:** Check the units and probe contact before condemning a part.
 
