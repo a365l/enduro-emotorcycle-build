@@ -31,6 +31,7 @@
 - New rotor fitted to the wheel (photo 36). Wheel ready to go back in. Adapter, standoffs and bolts laid out on the cardboard.
 - Reminders for reassembly (photo 37): throttle connector is unplugged from the controller, so reconnect it. The ignition wire has fallen out of its crimp again (FL-009 recurrence), so redo it properly before any powered test.
 - ~22:50: trying to refit the rear wheel on my own in a packed garage (photo 38). The bike was hanging from the ratchet strap, the wheel, cable and parts were all going at once, and boxes were stacked everywhere. Too many things to hold at once. Lesson: get the bike stable and supported first (frame or swingarm on a block) so both hands are free, or get a second person for the wheel refit.
+- ~23:05: **got the wheel back in on my own** (photos 40-41). Adapter back on its standoffs, axle nuts on both sides, caliper still hanging off. Still to do: pads, caliper on, cable zip-tied clear of the rotor, final axle torque, spin check.
 - Main battery line has no fuse, only the BMS. To-do before the road: DC-rated main fuse (~125-150 A) near the battery.
 - Still waiting on the M8 x 190 grade 8.8 bolts for the pegs.
 
@@ -108,3 +109,5 @@ Tonight went from properly frustrated to triumphant.
 | 37 | [37-throttle-unplugged-ignition-crimp-failed.jpg](media/26-12-10/37-throttle-unplugged-ignition-crimp-failed.jpg) | Reminder photo: throttle plug disconnected at the controller, and the ignition wire has pulled out of its crimp again. |
 | 38 | [38-cramped-garage-refitting-wheel.jpg](media/26-12-10/38-cramped-garage-refitting-wheel.jpg) | What working conditions actually look like: bike hanging from the strap, wheel on the floor, boxes stacked all round, trying to hold it all at once. |
 | 39 | [39-lining-up-wheel-into-swingarm.jpg](media/26-12-10/39-lining-up-wheel-into-swingarm.jpg) | Trying to line the wheel up with the swingarm dropouts on my own: swingarm hanging low, wheel held between my legs, axle and cable loose. |
+| 40 | [40-wheel-back-in-rotor-side-caliper-off.jpg](media/26-12-10/40-wheel-back-in-rotor-side-caliper-off.jpg) | Wheel back in, rotor side: new SM-RT66 in place, adapter back on its standoffs, axle nut on, caliper unbolted and hanging. Motor cable leaving the axle next to the rotor. |
+| 41 | [41-wheel-back-in-non-rotor-side-axle-nuts.jpg](media/26-12-10/41-wheel-back-in-non-rotor-side-axle-nuts.jpg) | Wheel back in, other side: axle in the dropout with torque plate and nuts on. |
