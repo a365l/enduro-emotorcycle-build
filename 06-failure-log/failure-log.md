@@ -184,6 +184,8 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 ---
 
+- 13/12/2026: Crimping still unreliable. The new ratchet crimper doesn't match the terminals I have (only yellow), and with my old crimper about 60% of crimps come loose on a pull. Hypothesis: terminal barrel too big for the wire (yellow 4-6 mm² used on thin wire), not the tools. Fix to try: proper red/blue/yellow kit matched to wire size, pull-test every crimp.
+
 ## FL-010 - 21/11/2026 - DC-DC converter misdiagnosed as shorted - CLOSED 12/12/2026 (no-load pass)
 
 **Phase:** 3
