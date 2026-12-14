@@ -203,3 +203,5 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 **Lesson:** Check the units and probe contact before condemning a part.
 
 ---
+
+- 14/12/2026, recalled observation (not recorded at the time): I remember that on power-up on 12/12 the meter jumped to about 16 V or more for around a second, then settled. I remember it settling at 12.8 V, but photo 27 shows 12.29 V, so my memory of the numbers isn't reliable. Possible causes (hypotheses): start-up overshoot with no load, XT contact bounce while plugging in, or the meter's auto-range settling. Matters because 12 V lights/electronics may not like 16 V+. Next test: film the meter during power-up, use MIN/MAX if the meter has it, repeat with no load and then with a small 12 V load (bulb or light). FL-010 stays closed for 'converter works', open question on start-up overshoot.
