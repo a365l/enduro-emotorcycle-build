@@ -15,6 +15,7 @@
 - 20:23: fuse holder wire trimmed and clamped again (photo 10, after). The insulation now goes right up into the holder, with no bare wire hanging out like before.
 - ~20:24: looked for a better way to join my wires, since the crimps keep failing. Wanted something with a clamp on each side like the fuse holder. Found WAGO 221-2411 inline lever connectors, which look like the best option for most of the small wires. Not ordered or tested yet. Notes are in the trade studies.
 - 20:29: continuity test on the DC-DC input harness **passed**, everything unplugged. Didn't write down the readings or take a photo of the meter.
+- 20:44: took the throttle and mirror off the right side of the bars (photo 13). Next I'm taking off the old horn and indicator switches and replacing them with two double switches.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -36,6 +37,7 @@
 - The DC-DC output ends (yellow and black) are still bare. Sort before powering up.
 - Fuse holder clamp: tug test not recorded yet.
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
+- New double switches: rating not checked, and the terminals still need mapping with the meter.
 
 ## Next session
 - Check the thinnest wire size, then pull-test WAGO, solder and crimp joints against each other.
@@ -56,3 +58,4 @@
 | 10 | [10-fuse-holder-wire-after.jpg](media/26-12-28/10-fuse-holder-wire-after.jpg) | After: red feed trimmed, with the insulation going into the fuse holder. Red ring lug on the other end. |
 | 11 | [11-fuse-holder-converter-side.jpg](media/26-12-28/11-fuse-holder-converter-side.jpg) | Other side of the fuse holder: the converter's red wire goes in with no bare wire showing. Splice covered in green heat-shrink. Yellow and black output ends still bare. |
 | 12 | [12-dcdc-input-harness-overview.jpg](media/26-12-28/12-dcdc-input-harness-overview.jpg) | The whole DC-DC input harness laid out: ring lugs for B+ (red) and B- (black), fuse holder on the red, covered splice on the black, then the converter. Output ends still bare. Meter, US.PRO crimper and tape on the box lid. |
+| 13 | [13-right-bar-stripped-for-new-switches.jpg](media/26-12-28/13-right-bar-stripped-for-new-switches.jpg) | Right side of the handlebar stripped bare to swap the old switches for two double switches. Controller and harness on top of the frame. |
