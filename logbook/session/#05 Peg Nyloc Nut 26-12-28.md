@@ -17,6 +17,7 @@
 - 20:29: continuity test on the DC-DC input harness **passed**, everything unplugged. Didn't write down the readings or take a photo of the meter.
 - 20:44: took the throttle and mirror off the right side of the bars (photo 13). Next I'm taking off the old horn and indicator switches and replacing them with two double switches.
 - 20:52: test-fitted the new double switch on the bar (photos 14-15). The clamp screws don't reach far enough to do up. Plan is to take some of the plastic away with a file and rotary file so it fits. Bar diameter at that spot not measured yet.
+- 20:55: switch off the bar and the clamp apart, ready to file (photo 16). It's held on by two short self-tapping screws into plastic. Using a burr in the drill.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -62,3 +63,4 @@
 | 13 | [13-right-bar-stripped-for-new-switches.jpg](media/26-12-28/13-right-bar-stripped-for-new-switches.jpg) | Right side of the handlebar stripped bare to swap the old switches for two double switches. Controller and harness on top of the frame. |
 | 14 | [14-new-switch-clamp-gap-closeup.jpg](media/26-12-28/14-new-switch-clamp-gap-closeup.jpg) | Close-up of the new switch housing against the bar, before any filing. |
 | 15 | [15-new-switch-test-fit-on-bar.jpg](media/26-12-28/15-new-switch-test-fit-on-bar.jpg) | New two-button switch test-fitted on the bar near the bend by the stem. Clamp not done up, because the screws don't reach. |
+| 16 | [16-switch-clamp-apart-with-burr.jpg](media/26-12-28/16-switch-clamp-apart-with-burr.jpg) | Switch housing, loose clamp half and short self-tapping screws, before filing. Rotary burr in the drill. |
