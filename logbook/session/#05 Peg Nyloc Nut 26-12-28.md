@@ -11,6 +11,7 @@
 - ~20:10: insulated that splice with green heat-shrink and melted it down with a lighter (photo 07). The joint itself was good, so I kept it and just covered it cleanly. It's the DC-DC input negative, so the green is only the shrink colour, not an earth.
 - ~20:15: feeling a bit lost. Everything feels fragile, my crimps keep coming out, and it's a really tight space to work in. Also found two loose wires at the controller and I'm not sure where they came from (FL-011).
 - New caliper bolts arrived for front and back, a mix of black flanged button heads and black socket caps, plus spare nylocs in the same package (photo 08). The nyloc on the pegs came from this package. Bolts not fitted yet. Can't remember the size, the ones I picked in the trade study were M6 x 30 10.9.
+- ~20:21: redoing the red wire into the fuse holder (photo 09, before). Too much bare wire is showing. It was fine as a temporary setup for the 12/12 test, but it can't go inside the bike like that, so I'm trimming it and clamping it properly.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -45,3 +46,4 @@
 | 06 | [06-dcdc-negative-splice-strands-out.jpg](media/26-12-28/06-dcdc-negative-splice-strands-out.jpg) | Yellow butt splice on the DC-DC black input wire: loose strands at both ends and a split in the sleeve. The other black wire (output) has a bare, frayed end. |
 | 07 | [07-dcdc-negative-splice-heat-shrunk.jpg](media/26-12-28/07-dcdc-negative-splice-heat-shrunk.jpg) | Same splice covered with green heat-shrink. Heat-shrink pack in my hand, DC-DC output ends still bare, red feed going into the fuse holder. |
 | 08 | [08-caliper-bolts-and-nylocs-arrived.jpg](media/26-12-28/08-caliper-bolts-and-nylocs-arrived.jpg) | Bag of new black caliper bolts (flanged button heads and socket caps) with spare nyloc nuts. Box of red ring terminals behind. |
+| 09 | [09-fuse-holder-wire-exposed-before.jpg](media/26-12-28/09-fuse-holder-wire-exposed-before.jpg) | Before: red feed into the fuse holder with bare wire and a few loose strands showing outside the clamp. |
