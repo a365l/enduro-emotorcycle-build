@@ -10,6 +10,7 @@
 - Checked the DC-DC test harness before reusing it (photo 06). The yellow butt splice on the black input wire has strands sticking out at both ends and a split in the sleeve. This was the joint from the 12/12 test.
 - ~20:10: insulated that splice with green heat-shrink and melted it down with a lighter (photo 07). The joint itself was good, so I kept it and just covered it cleanly. It's the DC-DC input negative, so the green is only the shrink colour, not an earth.
 - ~20:15: feeling a bit lost. Everything feels fragile, my crimps keep coming out, and it's a really tight space to work in. Also found two loose wires at the controller and I'm not sure where they came from (FL-011).
+- New caliper bolts arrived for front and back, black flanged button heads, plus spare nylocs in the same package (photo 08). The nyloc on the pegs came from this package. Bolts not fitted yet. Can't remember the size, the ones I picked in the trade study were M6 x 30 10.9.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -18,6 +19,7 @@
 - `#04 Parts Arrived 26-12-10.md` (pegs first fitted)
 - `#03 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
 - `../../06-failure-log/failure-log.md` (FL-009 crimps, FL-011 loose wires)
+- `../../02-trade-studies/caliper-bolt-selection-raw-notes.md` (why I picked these bolts)
 
 ## Blockers / open questions
 - In photo 01 the square washer sits off-centre on the BB shell, and part of the shell opening shows above it. The M8 bolt is much thinner than the shell bore, so nothing centres it. Check both sides and re-centre if it's off.
@@ -27,6 +29,7 @@
 - Headlight voltage and wire functions not confirmed. Expected red +, black -, green control. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
 - DC-DC negative splice: pull test and a continuity reading not recorded yet.
 - The DC-DC output ends (yellow and black) are still bare, and there's a bit of bare wire showing where the red goes into the fuse holder. Sort both before powering up.
+- New caliper bolts: confirm thread size and length against the old ones before fitting. The bag has more than one length in it.
 
 ## Next session
 - Do the checks above, with photos of both sides and the torque value.
@@ -41,3 +44,4 @@
 | 05 | [05-controller-b-plus-two-lugs.jpg](media/26-12-28/05-controller-b-plus-two-lugs.jpg) | Fardriver terminals with the cover off. Two lugs stacked on B+ (red), battery lead on B- (black), and the three phase wires. |
 | 06 | [06-dcdc-negative-splice-strands-out.jpg](media/26-12-28/06-dcdc-negative-splice-strands-out.jpg) | Yellow butt splice on the DC-DC black input wire: loose strands at both ends and a split in the sleeve. The other black wire (output) has a bare, frayed end. |
 | 07 | [07-dcdc-negative-splice-heat-shrunk.jpg](media/26-12-28/07-dcdc-negative-splice-heat-shrunk.jpg) | Same splice covered with green heat-shrink. Heat-shrink pack in my hand, DC-DC output ends still bare, red feed going into the fuse holder. |
+| 08 | [08-caliper-bolts-and-nylocs-arrived.jpg](media/26-12-28/08-caliper-bolts-and-nylocs-arrived.jpg) | Bag of new black flanged button-head caliper bolts with spare nyloc nuts. Box of red ring terminals behind. |
