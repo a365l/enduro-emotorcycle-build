@@ -185,6 +185,7 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 ---
 
 - 13/12/2026: Crimping still unreliable. The new ratchet crimper doesn't match the terminals I have (only yellow), and with my old crimper about 60% of crimps come loose on a pull. Hypothesis: terminal barrel too big for the wire (yellow 4-6 mm² used on thin wire), not the tools. Fix to try: proper red/blue/yellow kit matched to wire size, pull-test every crimp.
+- 28/12/2026: crimps still coming out. It's a tight space to work in, so moving one wire disturbs the others. Same cause suspected as 13/12 (terminals too big for the wire), still a hypothesis. Next: the proper red/blue terminal kit, make joints off the bike where I can, pull-test every one.
 
 ## FL-010 - 21/11/2026 - DC-DC converter misdiagnosed as shorted - CLOSED 12/12/2026 (no-load pass)
 
@@ -205,3 +206,21 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 ---
 
 - 14/12/2026, recalled observation (not recorded at the time): I remember that on power-up on 12/12 the meter jumped to about 16 V or more for around a second, then settled. I remember it settling at 12.8 V, but photo 27 shows 12.29 V, so my memory of the numbers isn't reliable. Possible causes (hypotheses): start-up overshoot with no load, XT contact bounce while plugging in, or the meter's auto-range settling. Matters because 12 V lights/electronics may not like 16 V+. Next test: film the meter during power-up, use MIN/MAX if the meter has it, repeat with no load and then with a small 12 V load (bulb or light). FL-010 stays closed for 'converter works', open question on start-up overshoot.
+
+---
+
+## FL-011 - 28/12/2026 - Two loose wires found at the controller
+
+**Phase:** 3
+
+**Symptom:** Two wires at the Fardriver aren't connected to anything. I don't know where they came from. They might have come out of a connector, or never been connected from the factory.
+
+**Photo:** To take: both wire ends, and any empty slots in the nearby connectors.
+
+**Root cause:** Unknown. Going from memory of the wiring diagram I don't think they're important, but I haven't checked them against the pin table yet.
+
+**Fix:** Not fixed. Insulate both ends separately, then match the colours to the Fardriver pin table and look for empty connector slots.
+
+**Retest result:** -
+
+**Lesson:** Label wires and photograph connectors before moving the harness.

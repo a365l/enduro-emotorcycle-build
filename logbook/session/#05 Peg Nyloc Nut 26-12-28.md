@@ -9,6 +9,7 @@
 - Looked at where to feed the DC-DC from. Controller B+ already has two lugs on it, the main battery lead and the ignition feed (photo 05). The DC-DC input is already wired with its inline fuse and ring lugs, so I'm considering stacking it as a third lug.
 - Checked the DC-DC test harness before reusing it (photo 06). The yellow butt splice on the black input wire has strands sticking out at both ends and a split in the sleeve. This was the joint from the 12/12 test.
 - ~20:10: insulated that splice with green heat-shrink and melted it down with a lighter (photo 07). The joint itself was good, so I kept it and just covered it cleanly. It's the DC-DC input negative, so the green is only the shrink colour, not an earth.
+- ~20:15: feeling a bit lost. Everything feels fragile, my crimps keep coming out, and it's a really tight space to work in. Also found two loose wires at the controller and I'm not sure where they came from (FL-011).
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -16,6 +17,7 @@
 ## Related files
 - `#04 Parts Arrived 26-12-10.md` (pegs first fitted)
 - `#03 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
+- `../../06-failure-log/failure-log.md` (FL-009 crimps, FL-011 loose wires)
 
 ## Blockers / open questions
 - In photo 01 the square washer sits off-centre on the BB shell, and part of the shell opening shows above it. The M8 bolt is much thinner than the shell bore, so nothing centres it. Check both sides and re-centre if it's off.
