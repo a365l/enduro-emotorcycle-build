@@ -37,6 +37,7 @@
 - Lesson: put a plug wherever a cable goes through the frame, and route it before joining anything.
 - 23:30: battery unplugged. Both cut ends of the switch cable stripped back and a 3-pin JST pair ready to go in (photo 32).
 - 23:42: first half of the switch plug done with red butt crimps (photo 33). White + orange, brown and yellow only, the other four aren't used for now.
+- 23:54: both halves of the switch plug crimped (photo 35), so the switch can now be unplugged from the frame. Battery still unplugged. Spare wires still to seal, and not tested through the new plug yet.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -105,3 +106,4 @@
 | 32 | [32-switch-cable-cut-jst-plug-ready.jpg](media/26-12-28/32-switch-cable-cut-jst-plug-ready.jpg) | Cut switch cable, both ends, with the 3-pin JST pair on top of the frame. Battery plug apart. |
 | 33 | [33-switch-side-of-jst-plug-crimped.jpg](media/26-12-28/33-switch-side-of-jst-plug-crimped.jpg) | One half of the 3-pin plug: switch white + orange to plug white, brown to plug red, yellow to plug yellow. |
 | 34 | [34-frame-side-of-jst-plug-started.jpg](media/26-12-28/34-frame-side-of-jst-plug-started.jpg) | Second half of the plug started: 12 V feed crimped to the plug's orange. Blue and grey still to do. |
+| 35 | [35-both-halves-of-switch-plug-done.jpg](media/26-12-28/35-both-halves-of-switch-plug-done.jpg) | Both halves of the 3-pin switch plug finished, switch side on top of the frame, frame side in my hand. |
