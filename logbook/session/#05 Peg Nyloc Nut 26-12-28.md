@@ -20,6 +20,7 @@
 - 20:55: switch off the bar and the clamp apart, ready to file (photo 16). It's held on by two short self-tapping screws into plastic. Using a burr in the drill.
 - ~21:08: the double switch doesn't fit these bars, so I'm not using it here. Switched to a different pod with light, left/right indicators and horn buttons (photo 18). There's no official wiring diagram. The only wire colours I found are in a buyer's review on AliExpress (photo 17). Treating that as a starting point, not proof, until I've checked it with the meter.
 - 21:13: found the pod's own listing (photos 20-21). It's a Wuxing DK336, 36/48 V, for 22.2 mm bars, with a wire list. It disagrees with the review on the light wires: the listing says yellow in and white out, the review says white in and yellow out. Another shop agrees with the review. Need to test it on fused 12 V before joining anything.
+- 21:37: new switch pod fitted on the right side, and the throttle, mirror and grip are back on (photo 22). It's mounted with the horn at the top and the light at the bottom, so it's upside down compared to the listing. The pod's wires aren't connected yet.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -71,3 +72,4 @@
 | 19 | [19-switch-pod-wires-and-pins.jpg](media/26-12-28/19-switch-pod-wires-and-pins.jpg) | The pod's thin coloured wires with metal pins already crimped on from the factory. |
 | 20 | [20-dk336-listing-wire-colours.jpg](media/26-12-28/20-dk336-listing-wire-colours.jpg) | Wire list from the DK336 listing: yellow is headlight input, white is headlight output. The opposite of the review in photo 17. |
 | 21 | [21-dk336-listing-specs.jpg](media/26-12-28/21-dk336-listing-specs.jpg) | Full DK336 listing: 36/48 V, 22.2 mm bar, IP54, 1.5 m cable. No current rating given. |
+| 22 | [22-switch-pod-fitted-bars-back-together.jpg](media/26-12-28/22-switch-pod-fitted-bars-back-together.jpg) | Bars back together: new switch pod next to the throttle, both mirrors on, the old screen off. Pod wires hanging loose, not connected. |

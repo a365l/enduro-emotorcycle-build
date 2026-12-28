@@ -103,6 +103,8 @@ Sources disagree on the light wires. The seller's listing says yellow in, white 
 
 ⚠️ Don't assume the pod's yellow is the same as the DC-DC's yellow (12 V supply). Test which light wire is the input first. Never put the 72 V pack on this pod.
 
+The pod is mounted upside down (horn at the top), so left and right swap over: the button on my right uses the wire listed as left (blue), and the one on my left uses green. Confirm with the meter, then wire the indicators to match.
+
 ### 6. Signal harness (Fardriver)
 
 See the [connector map](./phase-2-fardriver/README.md#wiring-reference) and [`07-firmware-config/fardriver-parameters.md`](./07-firmware-config/fardriver-parameters.md) for the full pin table: high/low brake, ignition, hall, throttle, three-speed, alarm and lock, analog meter, program port, reverse, boost/cruise.
