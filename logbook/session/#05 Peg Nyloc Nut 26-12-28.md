@@ -30,6 +30,7 @@
 - 22:33: light and horn joined up to the DC-DC (photo 28), not powered yet. The 12 V fuse isn't in, white and orange go straight to the DC-DC's yellow for now. The switch's spare pins still need covering.
 - 22:41: controller cover back on, DC-DC moved off the terminals and connected through its 72 V fuse holder, and the switch's spare pins taped up (photo 29). Still no 12 V fuse in the light feed.
 - **22:42: the headlight works (photo 30).** Running off the 72 V pack through the DC-DC and the new switch. I was not thinking that was gonna work.
+- Horn works too, from the new horn button. It's a little quiet. Hypothesis: it might be a 36 V light and horn running on 12 V. But it's good, it works, I'm happy.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -46,7 +47,7 @@
 - The bolt is only part-threaded. Check the nut is clamping the stack and hasn't run out of thread. If it has, add a washer.
 - Torque not recorded (target about 25 Nm).
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
-- Headlight lights up on the DC-DC's 12 V. Horn on the red wire not confirmed yet.
+- Headlight and horn both work on the DC-DC's 12 V. The horn is quiet. Check the lamp for a voltage rating.
 - Voltage and current with the light on not measured yet.
 - DC-DC negative splice: pull test not recorded yet. Continuity passed, but no reading written down.
 - DC-DC output wires are marked 2.5 mm², but red terminals are for 0.5-1.5 mm². Tug test not recorded yet.
