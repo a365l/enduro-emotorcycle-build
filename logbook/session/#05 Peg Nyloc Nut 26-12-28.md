@@ -27,6 +27,7 @@
 - 22:15: got a mini blade fuse out for the 12 V side (photo 24), then got stuck on how to connect it, because I don't have a proper holder for it to hand.
 - 22:16: joined the switch's yellow and brown to a 3-pin lead that plugs into the headlight (photo 25), using red butt crimps. The lead's own colours are different to the headlight's (red, white, black going to green, black, red), so they need checking through the plug with the meter.
 - 22:25: put red butt connectors on the DC-DC's two output wires (photos 26-27), so there are no bare ends left on them. Definitely one of my cleaner electrical jobs.
+- 22:33: light and horn joined up to the DC-DC (photo 28), not powered yet. The 12 V fuse isn't in, white and orange go straight to the DC-DC's yellow for now. The switch's spare pins still need covering.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -85,3 +86,4 @@
 | 25 | [25-switch-joined-to-headlight-plug.jpg](media/26-12-28/25-switch-joined-to-headlight-plug.jpg) | Switch yellow crimped to the lead's red, switch brown to the lead's black, white left free. Lead plugged into the headlight. |
 | 26 | [26-dcdc-harness-output-splices-overview.jpg](media/26-12-28/26-dcdc-harness-output-splices-overview.jpg) | DC-DC harness with red butt connectors on both output wires, fuse holder on the 72 V side. |
 | 27 | [27-dcdc-output-splices-closeup.jpg](media/26-12-28/27-dcdc-output-splices-closeup.jpg) | Close-up of the output butt connectors. The black wire is printed 2.5 mm². Copper offcuts on the box lid. |
+| 28 | [28-light-and-horn-wired-before-power.jpg](media/26-12-28/28-light-and-horn-wired-before-power.jpg) | Light and horn wiring joined up, before any power. No 12 V fuse in the line yet, and the switch's four spare pins are still bare above the controller terminals. |
