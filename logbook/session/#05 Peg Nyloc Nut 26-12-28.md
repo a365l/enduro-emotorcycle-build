@@ -28,6 +28,7 @@
 - 22:16: joined the switch's yellow and brown to a 3-pin lead that plugs into the headlight (photo 25), using red butt crimps. The lead's own colours are different to the headlight's (red, white, black going to green, black, red), so they need checking through the plug with the meter.
 - 22:25: put red butt connectors on the DC-DC's two output wires (photos 26-27), so there are no bare ends left on them. Definitely one of my cleaner electrical jobs.
 - 22:33: light and horn joined up to the DC-DC (photo 28), not powered yet. The 12 V fuse isn't in, white and orange go straight to the DC-DC's yellow for now. The switch's spare pins still need covering.
+- 22:41: controller cover back on, DC-DC moved off the terminals and connected through its 72 V fuse holder, and the switch's spare pins taped up (photo 29). Still no 12 V fuse in the light feed.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -87,3 +88,4 @@
 | 26 | [26-dcdc-harness-output-splices-overview.jpg](media/26-12-28/26-dcdc-harness-output-splices-overview.jpg) | DC-DC harness with red butt connectors on both output wires, fuse holder on the 72 V side. |
 | 27 | [27-dcdc-output-splices-closeup.jpg](media/26-12-28/27-dcdc-output-splices-closeup.jpg) | Close-up of the output butt connectors. The black wire is printed 2.5 mm². Copper offcuts on the box lid. |
 | 28 | [28-light-and-horn-wired-before-power.jpg](media/26-12-28/28-light-and-horn-wired-before-power.jpg) | Light and horn wiring joined up, before any power. No 12 V fuse in the line yet, and the switch's four spare pins are still bare above the controller terminals. |
+| 29 | [29-cover-on-converter-moved.jpg](media/26-12-28/29-cover-on-converter-moved.jpg) | Overview: controller cover on, DC-DC moved to the side, spare switch pins taped. |
