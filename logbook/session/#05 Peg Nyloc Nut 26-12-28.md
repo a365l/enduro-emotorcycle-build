@@ -13,6 +13,7 @@
 - New caliper bolts arrived for front and back, a mix of black flanged button heads and black socket caps, plus spare nylocs in the same package (photo 08). The nyloc on the pegs came from this package. Bolts not fitted yet. Can't remember the size, the ones I picked in the trade study were M6 x 30 10.9.
 - ~20:21: redoing the red wire into the fuse holder (photo 09, before). Too much bare wire is showing. It was fine as a temporary setup for the 12/12 test, but it can't go inside the bike like that, so I'm trimming it and clamping it properly.
 - 20:23: fuse holder wire trimmed and clamped again (photo 10, after). The insulation now goes right up into the holder, with no bare wire hanging out like before.
+- ~20:24: looked for a better way to join my wires, since the crimps keep failing. Wanted something with a clamp on each side like the fuse holder. Found WAGO 221-2411 inline lever connectors, which look like the best option for most of the small wires. Not ordered or tested yet. Notes are in the trade studies.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -22,6 +23,7 @@
 - `#03 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
 - `../../06-failure-log/failure-log.md` (FL-009 crimps, FL-011 loose wires)
 - `../../02-trade-studies/caliper-bolt-selection-raw-notes.md` (why I picked these bolts)
+- `../../02-trade-studies/wire-joining-raw-notes.md` (ways to join thin wires)
 
 ## Blockers / open questions
 - In photo 01 the square washer sits off-centre on the BB shell, and part of the shell opening shows above it. The M8 bolt is much thinner than the shell bore, so nothing centres it. Check both sides and re-centre if it's off.
@@ -35,6 +37,7 @@
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
 
 ## Next session
+- Check the thinnest wire size, then pull-test WAGO, solder and crimp joints against each other.
 - Do the checks above, with photos of both sides and the torque value.
 
 ## Photo log
