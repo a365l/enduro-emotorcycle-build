@@ -7,6 +7,7 @@
 - The bolt comes well past the nut, with several threads showing, so the nylon is fully engaged.
 - Started on the headlight. It has 3 wires in a 3-pin plug: red, black and green (photos 03-04). Not powered yet. Plan is to run it off the DC-DC through a switch.
 - Looked at where to feed the DC-DC from. Controller B+ already has two lugs on it, the main battery lead and the ignition feed (photo 05). The DC-DC input is already wired with its inline fuse and ring lugs, so I'm considering stacking it as a third lug.
+- Checked the DC-DC test harness before reusing it (photo 06). The yellow butt splice on the black input wire has strands sticking out at both ends and a split in the sleeve. The thick wire doesn't fit in it properly. This was the temporary joint from the 12/12 test.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -21,6 +22,7 @@
 - Torque not recorded (target about 25 Nm).
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
 - Headlight voltage and wire functions not confirmed. Expected red +, black -, green control. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
+- DC-DC negative splice needs redoing before it goes on the bike. Taping over it wouldn't fix the joint.
 
 ## Next session
 - Do the checks above, with photos of both sides and the torque value.
@@ -33,3 +35,4 @@
 | 03 | [03-headlight-3-wire-plug.jpg](media/26-12-28/03-headlight-3-wire-plug.jpg) | 3-pin plug with red, black and green wires, for the headlight. |
 | 04 | [04-headlight-on-fork.jpg](media/26-12-28/04-headlight-on-fork.jpg) | The headlight on the fork, above the front tyre. |
 | 05 | [05-controller-b-plus-two-lugs.jpg](media/26-12-28/05-controller-b-plus-two-lugs.jpg) | Fardriver terminals with the cover off. Two lugs stacked on B+ (red), battery lead on B- (black), and the three phase wires. |
+| 06 | [06-dcdc-negative-splice-strands-out.jpg](media/26-12-28/06-dcdc-negative-splice-strands-out.jpg) | Yellow butt splice on the DC-DC black input wire: loose strands at both ends and a split in the sleeve. The other black wire (output) has a bare, frayed end. |
