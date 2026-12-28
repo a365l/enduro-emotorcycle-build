@@ -19,6 +19,7 @@
 - 20:52: test-fitted the new double switch on the bar (photos 14-15). The clamp screws don't reach far enough to do up. Plan is to take some of the plastic away with a file and rotary file so it fits. Bar diameter at that spot not measured yet.
 - 20:55: switch off the bar and the clamp apart, ready to file (photo 16). It's held on by two short self-tapping screws into plastic. Using a burr in the drill.
 - ~21:08: the double switch doesn't fit these bars, so I'm not using it here. Switched to a different pod with light, left/right indicators and horn buttons (photo 18). There's no official wiring diagram. The only wire colours I found are in a buyer's review on AliExpress (photo 17). Treating that as a starting point, not proof, until I've checked it with the meter.
+- 21:13: found the pod's own listing (photos 20-21). It's a Wuxing DK336, 36/48 V, for 22.2 mm bars, with a wire list. It disagrees with the review on the light wires: the listing says yellow in and white out, the review says white in and yellow out. Another shop agrees with the review. Need to test it on fused 12 V before joining anything.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -40,7 +41,7 @@
 - The DC-DC output ends (yellow and black) are still bare. Sort before powering up.
 - Fuse holder clamp: tug test not recorded yet.
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
-- New switch pod: wire colours come from a review only. Need to map them with the meter and find the voltage and current rating. Table is in `wiring-key.md`.
+- New switch pod (DK336): sources disagree on whether white or yellow is the light input. Still to map with the meter and test on fused 12 V. No current rating found. Table is in `wiring-key.md`.
 
 ## Next session
 - Check the thinnest wire size, then pull-test WAGO, solder and crimp joints against each other.
@@ -68,3 +69,5 @@
 | 17 | [17-switch-pod-review-wire-colours.jpg](media/26-12-28/17-switch-pod-review-wire-colours.jpg) | Buyer's review listing the switch pod's wire colours. Not official and not checked by me yet. |
 | 18 | [18-new-switch-pod-light-indicators-horn.jpg](media/26-12-28/18-new-switch-pod-light-indicators-horn.jpg) | The switch pod: light button on top, left and right indicators, horn at the bottom. |
 | 19 | [19-switch-pod-wires-and-pins.jpg](media/26-12-28/19-switch-pod-wires-and-pins.jpg) | The pod's thin coloured wires with metal pins already crimped on from the factory. |
+| 20 | [20-dk336-listing-wire-colours.jpg](media/26-12-28/20-dk336-listing-wire-colours.jpg) | Wire list from the DK336 listing: yellow is headlight input, white is headlight output. The opposite of the review in photo 17. |
+| 21 | [21-dk336-listing-specs.jpg](media/26-12-28/21-dk336-listing-specs.jpg) | Full DK336 listing: 36/48 V, 22.2 mm bar, IP54, 1.5 m cable. No current rating given. |

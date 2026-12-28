@@ -86,20 +86,22 @@ B− ACC ───────────── DC-DC ground (common)
 | Headlight | 4-LED, voltage unknown. Run at 12V. |
 | Switch pod | Headlight, indicator rocker (common + L + R), horn. Indicators need a 12V LED flasher relay. |
 
-**New switch pod (28/12/26), wire colours from a buyer's review. NOT CHECKED with a meter yet.**
+**New switch pod, Wuxing DK336 (28/12/26). Listed for 36/48 V, no current rating found. Wire colours NOT CHECKED with a meter yet.**
+
+Sources disagree on the light wires. The seller's listing says yellow in, white out. A buyer's review and [Electric Scooter Parts](https://cart.electricscooterparts.com/handlebar-mount-switch-cluster-with-indicator-lights-for-turn-signals-lights-and-horn) (similar pod, 56 V maximum) say white in, yellow out.
 
 | Wire | Review says | Meter check (unplugged) | Result |
 |---|---|---|---|
 | Red | Common + in | Beeps to blue on left, green on right | |
 | Orange | Horn + in | Beeps to brown while horn is pressed | |
-| White | Light + in | Beeps to yellow with light on | |
+| White | Light + in (listing says out) | Beeps to yellow with light on | |
 | Black | Negative | Shouldn't beep to any other wire | |
 | Brown | Out to horn + | With orange | |
-| Yellow | Out to light + | With white | |
+| Yellow | Out to light + (listing says in) | With white | |
 | Blue | Out to left indicator + | With red | |
 | Green | Out to right indicator + | With red | |
 
-⚠️ The pod's yellow is the switched light output. The DC-DC's yellow is the 12 V supply. Don't join yellow to yellow.
+⚠️ Don't assume the pod's yellow is the same as the DC-DC's yellow (12 V supply). Test which light wire is the input first. Never put the 72 V pack on this pod.
 
 ### 6. Signal harness (Fardriver)
 
