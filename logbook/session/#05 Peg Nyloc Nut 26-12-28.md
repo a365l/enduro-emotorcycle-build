@@ -32,6 +32,7 @@
 - **22:42: the headlight works (photo 30).** Running off the 72 V pack through the DC-DC and the new switch. I was not thinking that was gonna work.
 - Horn works too, from the new horn button. It's a little quiet. Hypothesis: it might be a 36 V light and horn running on 12 V. But it's good, it works, I'm happy.
 - 22:46: calling it done was premature. The 12 V side isn't linked to the ignition, so it's always on whenever the battery cable is in. That's because the DC-DC is fed straight from B+.
+- 23:17: everything packed into the frame: battery, controller, DC-DC and its fuse holder (photo 31). Side panel still off.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -95,3 +96,4 @@
 | 28 | [28-light-and-horn-wired-before-power.jpg](media/26-12-28/28-light-and-horn-wired-before-power.jpg) | Light and horn wiring joined up, before any power. No 12 V fuse in the line yet, and the switch's four spare pins are still bare above the controller terminals. |
 | 29 | [29-cover-on-converter-moved.jpg](media/26-12-28/29-cover-on-converter-moved.jpg) | Overview: controller cover on, DC-DC moved to the side, spare switch pins taped. |
 | 30 | [30-headlight-working-first-light.jpg](media/26-12-28/30-headlight-working-first-light.jpg) | **Pass:** headlight on, powered from the 72 V pack through the DC-DC. |
+| 31 | [31-everything-packed-in-frame.jpg](media/26-12-28/31-everything-packed-in-frame.jpg) | Battery, controller, DC-DC and fuse holder all inside the frame, side panel hanging open. |
