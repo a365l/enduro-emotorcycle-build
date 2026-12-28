@@ -93,10 +93,10 @@ Sources disagree on the light wires. The seller's listing says yellow in, white 
 | Wire | Review says | Meter check (unplugged) | Result |
 |---|---|---|---|
 | Red | Common + in | Beeps to blue on left, green on right | |
-| Orange | Horn + in | Beeps to brown while horn is pressed | |
+| Orange | Horn + in | Beeps to brown while horn is pressed | ✅ 28/12/26, horn pair with brown |
 | White | Light + in (listing says out) | Beeps to yellow with light on | ✅ 28/12/26, light pair with yellow. Using it as the input |
 | Black | Negative | Shouldn't beep to any other wire | |
-| Brown | Out to horn + | With orange | |
+| Brown | Out to horn + | With orange | ✅ 28/12/26, horn pair with orange |
 | Yellow | Out to light + (listing says in) | With white | ✅ 28/12/26, light pair with white. Using it as the output |
 | Blue | Out to left indicator + | With red | |
 | Green | Out to right indicator + | With red | |
