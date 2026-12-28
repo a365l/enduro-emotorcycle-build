@@ -94,10 +94,10 @@ Sources disagree on the light wires. The seller's listing says yellow in, white 
 |---|---|---|---|
 | Red | Common + in | Beeps to blue on left, green on right | |
 | Orange | Horn + in | Beeps to brown while horn is pressed | |
-| White | Light + in (listing says out) | Beeps to yellow with light on | |
+| White | Light + in (listing says out) | Beeps to yellow with light on | ✅ 28/12/26, light pair with yellow. Using it as the input |
 | Black | Negative | Shouldn't beep to any other wire | |
 | Brown | Out to horn + | With orange | |
-| Yellow | Out to light + (listing says in) | With white | |
+| Yellow | Out to light + (listing says in) | With white | ✅ 28/12/26, light pair with white. Using it as the output |
 | Blue | Out to left indicator + | With red | |
 | Green | Out to right indicator + | With red | |
 

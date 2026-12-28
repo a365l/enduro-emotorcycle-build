@@ -21,6 +21,7 @@
 - ~21:08: the double switch doesn't fit these bars, so I'm not using it here. Switched to a different pod with light, left/right indicators and horn buttons (photo 18). There's no official wiring diagram. The only wire colours I found are in a buyer's review on AliExpress (photo 17). Treating that as a starting point, not proof, until I've checked it with the meter.
 - 21:13: found the pod's own listing (photos 20-21). It's a Wuxing DK336, 36/48 V, for 22.2 mm bars, with a wire list. It disagrees with the review on the light wires: the listing says yellow in and white out, the review says white in and yellow out. Another shop agrees with the review. Need to test it on fused 12 V before joining anything.
 - 21:37: new switch pod fitted on the right side, and the throttle, mirror and grip are back on (photo 22). It's mounted with the horn at the top and the light at the bottom, so it's upside down compared to the listing. The pod's wires aren't connected yet.
+- 21:39: multimeter test on the switch pod. White and yellow are the two wires for the light button. Just doing the front light for now, the horn and indicators can wait. No photo of the meter.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
