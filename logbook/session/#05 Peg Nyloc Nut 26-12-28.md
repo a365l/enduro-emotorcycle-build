@@ -53,3 +53,4 @@
 | 08 | [08-caliper-bolts-and-nylocs-arrived.jpg](media/26-12-28/08-caliper-bolts-and-nylocs-arrived.jpg) | Bag of new black caliper bolts (flanged button heads and socket caps) with spare nyloc nuts. Box of red ring terminals behind. |
 | 09 | [09-fuse-holder-wire-exposed-before.jpg](media/26-12-28/09-fuse-holder-wire-exposed-before.jpg) | Before: red feed into the fuse holder with bare wire and a few loose strands showing outside the clamp. |
 | 10 | [10-fuse-holder-wire-after.jpg](media/26-12-28/10-fuse-holder-wire-after.jpg) | After: red feed trimmed, with the insulation going into the fuse holder. Red ring lug on the other end. |
+| 11 | [11-fuse-holder-converter-side.jpg](media/26-12-28/11-fuse-holder-converter-side.jpg) | Other side of the fuse holder: the converter's red wire goes in with no bare wire showing. Splice covered in green heat-shrink. Yellow and black output ends still bare. |
