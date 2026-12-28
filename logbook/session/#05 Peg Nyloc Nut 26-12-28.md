@@ -6,6 +6,7 @@
 - Swapped the M8 nut on the peg bolt for a nyloc (photo 01). The old one was the nut I borrowed off my weight bench on 12/12 (Session 04).
 - The bolt comes well past the nut, with several threads showing, so the nylon is fully engaged.
 - Started on the headlight. It has 3 wires in a 3-pin plug: red, black and green (photos 03-04). Not powered yet. Plan is to run it off the DC-DC through a switch.
+- Looked at where to feed the DC-DC from. Controller B+ already has two lugs on it, the main battery lead and the ignition feed (photo 05). The DC-DC input is already wired with its inline fuse and ring lugs, so I'm considering stacking it as a third lug.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -31,3 +32,4 @@
 | 02 | [02-overview-bike-peg-fitted.jpg](media/26-12-28/02-overview-bike-peg-fitted.jpg) | Overview from the back: rear wheel in, peg fitted, rear held by the ratchet strap, controller and harness sitting out on top of the frame. |
 | 03 | [03-headlight-3-wire-plug.jpg](media/26-12-28/03-headlight-3-wire-plug.jpg) | 3-pin plug with red, black and green wires, for the headlight. |
 | 04 | [04-headlight-on-fork.jpg](media/26-12-28/04-headlight-on-fork.jpg) | The headlight on the fork, above the front tyre. |
+| 05 | [05-controller-b-plus-two-lugs.jpg](media/26-12-28/05-controller-b-plus-two-lugs.jpg) | Fardriver terminals with the cover off. Two lugs stacked on B+ (red), battery lead on B- (black), and the three phase wires. |
