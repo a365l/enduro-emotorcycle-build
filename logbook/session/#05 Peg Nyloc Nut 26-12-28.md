@@ -25,6 +25,7 @@
 - 21:42: looked up what the headlight's wires do, before connecting anything. Several listings for the same type (4 LEDs, 3-pin plug, red/black/green) say green is the light, red is a built-in horn and black is ground. That's different from what I assumed on 21/11 (red + for the light). Still to test on fused 12 V.
 - 21:45: tested the horn button with the meter too, orange to brown, and it passed (photo 23). The old setup had a horn on it somewhere, which fits with the headlight having one built in. Next: wire up the light and horn.
 - 22:15: got a mini blade fuse out for the 12 V side (photo 24), then got stuck on how to connect it, because I don't have a proper holder for it to hand.
+- 22:16: joined the switch's yellow and brown to a 3-pin lead that plugs into the headlight (photo 25), using red butt crimps. The lead's own colours are different to the headlight's (red, white, black going to green, black, red), so they need checking through the plug with the meter.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -47,6 +48,7 @@
 - Fuse holder clamp: tug test not recorded yet.
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
 - New switch pod (DK336): sources disagree on whether white or yellow is the light input. Still to map with the meter and test on fused 12 V. No current rating found. Table is in `wiring-key.md`.
+- The 12 V side blade fuses were bought without a holder. The holder was on the first shopping list but got dropped from the final order. Use a spare DEWIN holder with a 3 A tube fuse for now.
 
 ## Next session
 - Check the thinnest wire size, then pull-test WAGO, solder and crimp joints against each other.
@@ -79,3 +81,4 @@
 | 22 | [22-switch-pod-fitted-bars-back-together.jpg](media/26-12-28/22-switch-pod-fitted-bars-back-together.jpg) | Bars back together: new switch pod next to the throttle, both mirrors on, the old screen off. Pod wires hanging loose, not connected. |
 | 23 | [23-testing-switch-pod-with-meter.jpg](media/26-12-28/23-testing-switch-pod-with-meter.jpg) | Checking the switch pod's wires with the meter probes, pod fitted on the bars. |
 | 24 | [24-mini-blade-fuse-for-12v-side.jpg](media/26-12-28/24-mini-blade-fuse-for-12v-side.jpg) | Purple mini blade fuse from the kit, for the 12 V light and horn feed. |
+| 25 | [25-switch-joined-to-headlight-plug.jpg](media/26-12-28/25-switch-joined-to-headlight-plug.jpg) | Switch yellow crimped to the lead's red, switch brown to the lead's black, white left free. Lead plugged into the headlight. |
