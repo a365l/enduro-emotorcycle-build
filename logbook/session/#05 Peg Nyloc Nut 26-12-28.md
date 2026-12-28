@@ -22,6 +22,7 @@
 - 21:13: found the pod's own listing (photos 20-21). It's a Wuxing DK336, 36/48 V, for 22.2 mm bars, with a wire list. It disagrees with the review on the light wires: the listing says yellow in and white out, the review says white in and yellow out. Another shop agrees with the review. Need to test it on fused 12 V before joining anything.
 - 21:37: new switch pod fitted on the right side, and the throttle, mirror and grip are back on (photo 22). It's mounted with the horn at the top and the light at the bottom, so it's upside down compared to the listing. The pod's wires aren't connected yet.
 - 21:39: multimeter test on the switch pod. White and yellow are the two wires for the light button. Just doing the front light for now, the horn and indicators can wait. No photo of the meter.
+- 21:42: looked up what the headlight's wires do, before connecting anything. Several listings for the same type (4 LEDs, 3-pin plug, red/black/green) say green is the light, red is a built-in horn and black is ground. That's different from what I assumed on 21/11 (red + for the light). Still to test on fused 12 V.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -38,7 +39,7 @@
 - The bolt is only part-threaded. Check the nut is clamping the stack and hasn't run out of thread. If it has, add a washer.
 - Torque not recorded (target about 25 Nm).
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
-- Headlight voltage and wire functions not confirmed. Expected red +, black -, green control. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
+- Headlight voltage and wire functions not confirmed. Listings for the same type say green = light, red = horn, black = ground. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
 - DC-DC negative splice: pull test not recorded yet. Continuity passed, but no reading written down.
 - The DC-DC output ends (yellow and black) are still bare. Sort before powering up.
 - Fuse holder clamp: tug test not recorded yet.

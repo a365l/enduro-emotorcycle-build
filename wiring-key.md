@@ -83,7 +83,7 @@ B− ACC ───────────── DC-DC ground (common)
 |---|---|
 | DC-DC | Red = 72V in, yellow = 12V out, black ×2 = common ground. Unit 1 passed the resistance check. Unit 2 untested. |
 | Light bar | Temu dual-colour white/amber, 20 LEDs, maker Guangzhou Demu Car Products (car part). **12V only.** 3 wires: black = ground, red/white = the colours. Draw TBC. Switch via a relay. |
-| Headlight | 4-LED, voltage unknown. Run at 12V. |
+| Headlight | 4-LED, 3-pin plug, voltage unknown. Run at 12V. Listings for the same type ([1](https://www.ebay.com/itm/800729164923), [2](https://us.amazon.com/Headlight-Compatible-Waterproof-Connector-Electric/dp/B0DXTP818P)): **green = light +, red = built-in horn +, black = ground**. NOT TESTED on mine yet. |
 | Switch pod | Headlight, indicator rocker (common + L + R), horn. Indicators need a 12V LED flasher relay. |
 
 **New switch pod, Wuxing DK336 (28/12/26). Listed for 36/48 V, no current rating found. Wire colours NOT CHECKED with a meter yet.**
