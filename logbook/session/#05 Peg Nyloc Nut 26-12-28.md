@@ -104,3 +104,4 @@
 | 31 | [31-everything-packed-in-frame.jpg](media/26-12-28/31-everything-packed-in-frame.jpg) | Battery, controller, DC-DC and fuse holder all inside the frame, side panel hanging open. |
 | 32 | [32-switch-cable-cut-jst-plug-ready.jpg](media/26-12-28/32-switch-cable-cut-jst-plug-ready.jpg) | Cut switch cable, both ends, with the 3-pin JST pair on top of the frame. Battery plug apart. |
 | 33 | [33-switch-side-of-jst-plug-crimped.jpg](media/26-12-28/33-switch-side-of-jst-plug-crimped.jpg) | One half of the 3-pin plug: switch white + orange to plug white, brown to plug red, yellow to plug yellow. |
+| 34 | [34-frame-side-of-jst-plug-started.jpg](media/26-12-28/34-frame-side-of-jst-plug-started.jpg) | Second half of the plug started: 12 V feed crimped to the plug's orange. Blue and grey still to do. |
