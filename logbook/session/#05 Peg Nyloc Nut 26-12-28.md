@@ -12,6 +12,7 @@
 - ~20:15: feeling a bit lost. Everything feels fragile, my crimps keep coming out, and it's a really tight space to work in. Also found two loose wires at the controller and I'm not sure where they came from (FL-011).
 - New caliper bolts arrived for front and back, a mix of black flanged button heads and black socket caps, plus spare nylocs in the same package (photo 08). The nyloc on the pegs came from this package. Bolts not fitted yet. Can't remember the size, the ones I picked in the trade study were M6 x 30 10.9.
 - ~20:21: redoing the red wire into the fuse holder (photo 09, before). Too much bare wire is showing. It was fine as a temporary setup for the 12/12 test, but it can't go inside the bike like that, so I'm trimming it and clamping it properly.
+- 20:23: fuse holder wire trimmed and clamped again (photo 10, after). The insulation now goes right up into the holder, with no bare wire hanging out like before.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -29,7 +30,8 @@
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
 - Headlight voltage and wire functions not confirmed. Expected red +, black -, green control. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
 - DC-DC negative splice: pull test and a continuity reading not recorded yet.
-- The DC-DC output ends (yellow and black) are still bare, and there's a bit of bare wire showing where the red goes into the fuse holder. Sort both before powering up.
+- The DC-DC output ends (yellow and black) are still bare. Sort before powering up.
+- Fuse holder clamp: tug test not recorded yet.
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
 
 ## Next session
@@ -47,3 +49,4 @@
 | 07 | [07-dcdc-negative-splice-heat-shrunk.jpg](media/26-12-28/07-dcdc-negative-splice-heat-shrunk.jpg) | Same splice covered with green heat-shrink. Heat-shrink pack in my hand, DC-DC output ends still bare, red feed going into the fuse holder. |
 | 08 | [08-caliper-bolts-and-nylocs-arrived.jpg](media/26-12-28/08-caliper-bolts-and-nylocs-arrived.jpg) | Bag of new black caliper bolts (flanged button heads and socket caps) with spare nyloc nuts. Box of red ring terminals behind. |
 | 09 | [09-fuse-holder-wire-exposed-before.jpg](media/26-12-28/09-fuse-holder-wire-exposed-before.jpg) | Before: red feed into the fuse holder with bare wire and a few loose strands showing outside the clamp. |
+| 10 | [10-fuse-holder-wire-after.jpg](media/26-12-28/10-fuse-holder-wire-after.jpg) | After: red feed trimmed, with the insulation going into the fuse holder. Red ring lug on the other end. |
