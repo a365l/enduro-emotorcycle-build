@@ -36,6 +36,7 @@
 - 23:29: did the switch wiring wrong. I hardwired it, so the cable can't be managed through the hole and there's no way to get in with the panel on. Cut the switch cable. Plan is to put a JST plug in it, so one end goes through the hole and plugs into the other.
 - Lesson: put a plug wherever a cable goes through the frame, and route it before joining anything.
 - 23:30: battery unplugged. Both cut ends of the switch cable stripped back and a 3-pin JST pair ready to go in (photo 32).
+- 23:42: first half of the switch plug done with red butt crimps (photo 33). White + orange, brown and yellow only, the other four aren't used for now.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -102,3 +103,4 @@
 | 30 | [30-headlight-working-first-light.jpg](media/26-12-28/30-headlight-working-first-light.jpg) | **Pass:** headlight on, powered from the 72 V pack through the DC-DC. |
 | 31 | [31-everything-packed-in-frame.jpg](media/26-12-28/31-everything-packed-in-frame.jpg) | Battery, controller, DC-DC and fuse holder all inside the frame, side panel hanging open. |
 | 32 | [32-switch-cable-cut-jst-plug-ready.jpg](media/26-12-28/32-switch-cable-cut-jst-plug-ready.jpg) | Cut switch cable, both ends, with the 3-pin JST pair on top of the frame. Battery plug apart. |
+| 33 | [33-switch-side-of-jst-plug-crimped.jpg](media/26-12-28/33-switch-side-of-jst-plug-crimped.jpg) | One half of the 3-pin plug: switch white + orange to plug white, brown to plug red, yellow to plug yellow. |
