@@ -16,6 +16,7 @@
 - ~20:24: looked for a better way to join my wires, since the crimps keep failing. Wanted something with a clamp on each side like the fuse holder. Found WAGO 221-2411 inline lever connectors, which look like the best option for most of the small wires. Not ordered or tested yet. Notes are in the trade studies.
 - 20:29: continuity test on the DC-DC input harness **passed**, everything unplugged. Didn't write down the readings or take a photo of the meter.
 - 20:44: took the throttle and mirror off the right side of the bars (photo 13). Next I'm taking off the old horn and indicator switches and replacing them with two double switches.
+- 20:52: test-fitted the new double switch on the bar (photos 14-15). The clamp screws don't reach far enough to do up. Plan is to take some of the plastic away with a file and rotary file so it fits. Bar diameter at that spot not measured yet.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -59,3 +60,5 @@
 | 11 | [11-fuse-holder-converter-side.jpg](media/26-12-28/11-fuse-holder-converter-side.jpg) | Other side of the fuse holder: the converter's red wire goes in with no bare wire showing. Splice covered in green heat-shrink. Yellow and black output ends still bare. |
 | 12 | [12-dcdc-input-harness-overview.jpg](media/26-12-28/12-dcdc-input-harness-overview.jpg) | The whole DC-DC input harness laid out: ring lugs for B+ (red) and B- (black), fuse holder on the red, covered splice on the black, then the converter. Output ends still bare. Meter, US.PRO crimper and tape on the box lid. |
 | 13 | [13-right-bar-stripped-for-new-switches.jpg](media/26-12-28/13-right-bar-stripped-for-new-switches.jpg) | Right side of the handlebar stripped bare to swap the old switches for two double switches. Controller and harness on top of the frame. |
+| 14 | [14-new-switch-clamp-gap-closeup.jpg](media/26-12-28/14-new-switch-clamp-gap-closeup.jpg) | Close-up of the new switch housing against the bar, before any filing. |
+| 15 | [15-new-switch-test-fit-on-bar.jpg](media/26-12-28/15-new-switch-test-fit-on-bar.jpg) | New two-button switch test-fitted on the bar near the bend by the stem. Clamp not done up, because the screws don't reach. |
