@@ -33,6 +33,8 @@
 - Horn works too, from the new horn button. It's a little quiet. Hypothesis: it might be a 36 V light and horn running on 12 V. But it's good, it works, I'm happy.
 - 22:46: calling it done was premature. The 12 V side isn't linked to the ignition, so it's always on whenever the battery cable is in. That's because the DC-DC is fed straight from B+.
 - 23:17: everything packed into the frame: battery, controller, DC-DC and its fuse holder (photo 31). Side panel still off.
+- 23:29: did the switch wiring wrong. I hardwired it, so the cable can't be managed through the hole and there's no way to get in with the panel on. Cut the switch cable. Plan is to put a JST plug in it, so one end goes through the hole and plugs into the other.
+- Lesson: put a plug wherever a cable goes through the frame, and route it before joining anything.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -58,6 +60,7 @@
 - New switch pod (DK336): sources disagree on whether white or yellow is the light input. Still to map with the meter and test on fused 12 V. No current rating found. Table is in `wiring-key.md`.
 - The 12 V side blade fuses were bought without a holder. The holder was on the first shopping list but got dropped from the final order. Use a spare DEWIN holder with a 3 A tube fuse for now.
 - DC-DC stays on with the key off. Move its fused red feed from B+ to the spare `ACC 72V SW` lead on the switched side of the key, after redoing the ignition crimp (FL-009). Unplug the XT90 until then.
+- Switch cable is cut. Only 3 lines are needed for now: 12 V in (white + orange), light out (yellow), horn out (brown). So a 3-pin plug is enough until I fit indicators.
 
 ## Next session
 - Check the thinnest wire size, then pull-test WAGO, solder and crimp joints against each other.
