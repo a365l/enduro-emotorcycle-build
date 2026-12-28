@@ -14,6 +14,7 @@
 - ~20:21: redoing the red wire into the fuse holder (photo 09, before). Too much bare wire is showing. It was fine as a temporary setup for the 12/12 test, but it can't go inside the bike like that, so I'm trimming it and clamping it properly.
 - 20:23: fuse holder wire trimmed and clamped again (photo 10, after). The insulation now goes right up into the holder, with no bare wire hanging out like before.
 - ~20:24: looked for a better way to join my wires, since the crimps keep failing. Wanted something with a clamp on each side like the fuse holder. Found WAGO 221-2411 inline lever connectors, which look like the best option for most of the small wires. Not ordered or tested yet. Notes are in the trade studies.
+- 20:29: continuity test on the DC-DC input harness **passed**, everything unplugged. Didn't write down the readings or take a photo of the meter.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -31,7 +32,7 @@
 - Torque not recorded (target about 25 Nm).
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
 - Headlight voltage and wire functions not confirmed. Expected red +, black -, green control. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
-- DC-DC negative splice: pull test and a continuity reading not recorded yet.
+- DC-DC negative splice: pull test not recorded yet. Continuity passed, but no reading written down.
 - The DC-DC output ends (yellow and black) are still bare. Sort before powering up.
 - Fuse holder clamp: tug test not recorded yet.
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
