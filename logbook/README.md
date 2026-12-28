@@ -18,4 +18,4 @@ Each session covers: What I did, Decisions made, Related files, Blockers / open 
 | [#02](./session/%2302%20Brakes%2C%20Ignition%20%26%20Smoke%20Diagnosis%2026-11-21.md) | 21/11/26 | 3 | First logged session - brakes, ignition wiring, lights/12 V plan, bench runs, smoke diagnosis, runaway throttle |
 | [#03](./session/%2303%20Settings%20Check%20%26%20Rotor%20Chamfer%2026-12-03.md) | 03/12/26 | 3 | Rotor chamfered, Fardriver settings checked (Cruise already off, Assist Roll on) |
 | [#04](./session/%2304%20Parts%20Arrived%2026-12-10.md) | 10/12/26 | 3 | Parts arrived: rotor, sintered pads, crimper, fuses, DC fuse holders, washers. Waiting on peg bolts |
-| [#05](./session/%2305%20Peg%20Nyloc%20Nut%2026-12-28.md) | 28/12/26 | 3 | Borrowed peg nut swapped for a nyloc. Washer centring, torque and load test still to check |
+| [#05](./session/%2305%20Peg%20Nyloc%20Nut%2026-12-28.md) | 28/12/26 | 3 | Peg nyloc fitted, new switch pod on the bars, headlight working from the 72 V pack through the DC-DC |

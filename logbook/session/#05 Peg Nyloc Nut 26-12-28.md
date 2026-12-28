@@ -29,6 +29,7 @@
 - 22:25: put red butt connectors on the DC-DC's two output wires (photos 26-27), so there are no bare ends left on them. Definitely one of my cleaner electrical jobs.
 - 22:33: light and horn joined up to the DC-DC (photo 28), not powered yet. The 12 V fuse isn't in, white and orange go straight to the DC-DC's yellow for now. The switch's spare pins still need covering.
 - 22:41: controller cover back on, DC-DC moved off the terminals and connected through its 72 V fuse holder, and the switch's spare pins taped up (photo 29). Still no 12 V fuse in the light feed.
+- **22:42: the headlight works (photo 30).** Running off the 72 V pack through the DC-DC and the new switch. I was not thinking that was gonna work.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -45,7 +46,8 @@
 - The bolt is only part-threaded. Check the nut is clamping the stack and hasn't run out of thread. If it has, add a washer.
 - Torque not recorded (target about 25 Nm).
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
-- Headlight voltage and wire functions not confirmed. Listings for the same type say green = light, red = horn, black = ground. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
+- Headlight lights up on the DC-DC's 12 V. Horn on the red wire not confirmed yet.
+- Voltage and current with the light on not measured yet.
 - DC-DC negative splice: pull test not recorded yet. Continuity passed, but no reading written down.
 - DC-DC output wires are marked 2.5 mm², but red terminals are for 0.5-1.5 mm². Tug test not recorded yet.
 - Fuse holder clamp: tug test not recorded yet.
@@ -89,3 +91,4 @@
 | 27 | [27-dcdc-output-splices-closeup.jpg](media/26-12-28/27-dcdc-output-splices-closeup.jpg) | Close-up of the output butt connectors. The black wire is printed 2.5 mm². Copper offcuts on the box lid. |
 | 28 | [28-light-and-horn-wired-before-power.jpg](media/26-12-28/28-light-and-horn-wired-before-power.jpg) | Light and horn wiring joined up, before any power. No 12 V fuse in the line yet, and the switch's four spare pins are still bare above the controller terminals. |
 | 29 | [29-cover-on-converter-moved.jpg](media/26-12-28/29-cover-on-converter-moved.jpg) | Overview: controller cover on, DC-DC moved to the side, spare switch pins taped. |
+| 30 | [30-headlight-working-first-light.jpg](media/26-12-28/30-headlight-working-first-light.jpg) | **Pass:** headlight on, powered from the 72 V pack through the DC-DC. |
