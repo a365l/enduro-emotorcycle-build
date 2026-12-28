@@ -5,6 +5,7 @@
 ## What I did
 - Swapped the M8 nut on the peg bolt for a nyloc (photo 01). The old one was the nut I borrowed off my weight bench on 12/12 (Session 04).
 - The bolt comes well past the nut, with several threads showing, so the nylon is fully engaged.
+- Started on the headlight. It has 3 wires in a 3-pin plug: red, black and green (photos 03-04). Not powered yet. Plan is to run it off the DC-DC through a switch.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -18,6 +19,7 @@
 - The bolt is only part-threaded. Check the nut is clamping the stack and hasn't run out of thread. If it has, add a washer.
 - Torque not recorded (target about 25 Nm).
 - Load test not recorded: stand on each peg and see if it rotates. Only friction holds them.
+- Headlight voltage and wire functions not confirmed. Expected red +, black -, green control. Trace the cable back to the lamp first, because a throttle can use the same colours. Then test on 12 V.
 
 ## Next session
 - Do the checks above, with photos of both sides and the torque value.
@@ -27,3 +29,5 @@
 |---|---|---|
 | 01 | [01-peg-nyloc-nut-fitted.jpg](media/26-12-28/01-peg-nyloc-nut-fitted.jpg) | New nyloc on the peg bolt, round washer behind it inside the platform, several threads past the nut. Square washer between the peg and the BB shell, sitting off-centre. Some of the black finish is worn off the peg by the opening. |
 | 02 | [02-overview-bike-peg-fitted.jpg](media/26-12-28/02-overview-bike-peg-fitted.jpg) | Overview from the back: rear wheel in, peg fitted, rear held by the ratchet strap, controller and harness sitting out on top of the frame. |
+| 03 | [03-headlight-3-wire-plug.jpg](media/26-12-28/03-headlight-3-wire-plug.jpg) | 3-pin plug with red, black and green wires, for the headlight. |
+| 04 | [04-headlight-on-fork.jpg](media/26-12-28/04-headlight-on-fork.jpg) | The headlight on the fork, above the front tyre. |
