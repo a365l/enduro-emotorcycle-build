@@ -18,6 +18,7 @@
 - 20:44: took the throttle and mirror off the right side of the bars (photo 13). Next I'm taking off the old horn and indicator switches and replacing them with two double switches.
 - 20:52: test-fitted the new double switch on the bar (photos 14-15). The clamp screws don't reach far enough to do up. Plan is to take some of the plastic away with a file and rotary file so it fits. Bar diameter at that spot not measured yet.
 - 20:55: switch off the bar and the clamp apart, ready to file (photo 16). It's held on by two short self-tapping screws into plastic. Using a burr in the drill.
+- ~21:08: the double switch doesn't fit these bars, so I'm not using it here. Switched to a different pod with light, left/right indicators and horn buttons (photo 18). There's no official wiring diagram. The only wire colours I found are in a buyer's review on AliExpress (photo 17). Treating that as a starting point, not proof, until I've checked it with the meter.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -39,7 +40,7 @@
 - The DC-DC output ends (yellow and black) are still bare. Sort before powering up.
 - Fuse holder clamp: tug test not recorded yet.
 - New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
-- New double switches: rating not checked, and the terminals still need mapping with the meter.
+- New switch pod: wire colours come from a review only. Need to map them with the meter and find the voltage and current rating. Table is in `wiring-key.md`.
 
 ## Next session
 - Check the thinnest wire size, then pull-test WAGO, solder and crimp joints against each other.
@@ -64,3 +65,6 @@
 | 14 | [14-new-switch-clamp-gap-closeup.jpg](media/26-12-28/14-new-switch-clamp-gap-closeup.jpg) | Close-up of the new switch housing against the bar, before any filing. |
 | 15 | [15-new-switch-test-fit-on-bar.jpg](media/26-12-28/15-new-switch-test-fit-on-bar.jpg) | New two-button switch test-fitted on the bar near the bend by the stem. Clamp not done up, because the screws don't reach. |
 | 16 | [16-switch-clamp-apart-with-burr.jpg](media/26-12-28/16-switch-clamp-apart-with-burr.jpg) | Switch housing, loose clamp half and short self-tapping screws, before filing. Rotary burr in the drill. |
+| 17 | [17-switch-pod-review-wire-colours.jpg](media/26-12-28/17-switch-pod-review-wire-colours.jpg) | Buyer's review listing the switch pod's wire colours. Not official and not checked by me yet. |
+| 18 | [18-new-switch-pod-light-indicators-horn.jpg](media/26-12-28/18-new-switch-pod-light-indicators-horn.jpg) | The switch pod: light button on top, left and right indicators, horn at the bottom. |
+| 19 | [19-switch-pod-wires-and-pins.jpg](media/26-12-28/19-switch-pod-wires-and-pins.jpg) | The pod's thin coloured wires with metal pins already crimped on from the factory. |

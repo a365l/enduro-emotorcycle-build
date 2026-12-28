@@ -86,6 +86,21 @@ B− ACC ───────────── DC-DC ground (common)
 | Headlight | 4-LED, voltage unknown. Run at 12V. |
 | Switch pod | Headlight, indicator rocker (common + L + R), horn. Indicators need a 12V LED flasher relay. |
 
+**New switch pod (28/12/26), wire colours from a buyer's review. NOT CHECKED with a meter yet.**
+
+| Wire | Review says | Meter check (unplugged) | Result |
+|---|---|---|---|
+| Red | Common + in | Beeps to blue on left, green on right | |
+| Orange | Horn + in | Beeps to brown while horn is pressed | |
+| White | Light + in | Beeps to yellow with light on | |
+| Black | Negative | Shouldn't beep to any other wire | |
+| Brown | Out to horn + | With orange | |
+| Yellow | Out to light + | With white | |
+| Blue | Out to left indicator + | With red | |
+| Green | Out to right indicator + | With red | |
+
+⚠️ The pod's yellow is the switched light output. The DC-DC's yellow is the 12 V supply. Don't join yellow to yellow.
+
 ### 6. Signal harness (Fardriver)
 
 See the [connector map](./phase-2-fardriver/README.md#wiring-reference) and [`07-firmware-config/fardriver-parameters.md`](./07-firmware-config/fardriver-parameters.md) for the full pin table: high/low brake, ignition, hall, throttle, three-speed, alarm and lock, analog meter, program port, reverse, boost/cruise.
