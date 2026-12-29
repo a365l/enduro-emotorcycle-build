@@ -13,6 +13,7 @@
 - 16:39: checked the lever feel and I'm happy with it (photo 13). Turned out I'd squeezed the wrong lever. The one I'm bleeding isn't done yet.
 - 16:47: going again on the front. Air came out of the nipple when I put the tube on. Syringe held upright this time so the air sits at the plunger end (photo 14).
 - 17:18: getting ready to pump the tyres up with a 12 V pump off the car. Rear sidewall says tube type, 4PR, 49P, max load 185 kg at 225 kPa cold (photo 15), which is about 32.6 psi. Target 25 psi. Pressure reached not recorded yet.
+- 17:24: read the front sidewall: 26x4.0 (98-559), 100/90-22, 24B, part code looks like K1151E (photo 16). 24B is a load index of about 85 kg and a speed rating of 50 km/h, so the front tyre isn't rated for what this bike can do. No max pressure visible in the photo.
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -45,6 +46,7 @@
 - The 0.84 V is at rest only. FL-007 (runaway) and FL-008 (hum) are still open until the throttle wiggle test and a recorded retest.
 
 ## Next session
+- Front tyre is only rated to 50 km/h (B). Limit the speed to suit, or get a proper motorcycle front tyre.
 - Planned: bleed the brakes. Record what I used, how much air came out, and lever feel before and after.
 
 ## Photo log
@@ -65,3 +67,4 @@
 | 13 | [13-brake-lever-squeeze-check.jpg](media/26-12-29/13-brake-lever-squeeze-check.jpg) | Hand on a brake lever by the mirror. No bleed funnel or switch pod on this side. |
 | 14 | [14-syringe-upright-second-push.jpg](media/26-12-29/14-syringe-upright-second-push.jpg) | Syringe of oil connected to the front caliper, tube end at the bottom. Caliper looks wet with oil. |
 | 15 | [15-rear-tyre-sidewall-rating.jpg](media/26-12-29/15-rear-tyre-sidewall-rating.jpg) | Rear tyre sidewall: tube type, 4PR, 49P, max load 185 kg at 225 kPa cold. |
+| 16 | [16-front-tyre-sidewall.jpg](media/26-12-29/16-front-tyre-sidewall.jpg) | Front tyre sidewall: 26x4.0, 98-559, 100/90-22, 24B. |
