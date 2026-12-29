@@ -10,7 +10,8 @@
 - 16:14: started on the front brake bleed. Caliper off its mount with the hose still connected, yellow bleed block in, zip-tied to the frame (photo 08). Not opened yet.
 - 16:27: funnel is on the lever (photo 09) and I've started on the caliper end (photo 10). I've always had the same problem here: no matter how hard I push the syringe, nothing comes out, it's just resistance. Cause not found yet.
 - 16:35: got the oil moving this time. Half filled the syringe and all of it went in through the caliper, up to the funnel (photos 11-12). The stopper was in the funnel when it wouldn't push, which might be why, not confirmed. Closed the nipple. Not finished yet, still to drain down and check the lever feel.
-- 16:39: checked the lever feel and I'm happy with it (photo 13). The lever in the photo has no funnel or switch pod on it, so it needs confirming which brake this was. Drain down not recorded.
+- 16:39: checked the lever feel and I'm happy with it (photo 13). Turned out I'd squeezed the wrong lever. The one I'm bleeding isn't done yet.
+- 16:47: going again on the front. Air came out of the nipple when I put the tube on. Syringe held upright this time so the air sits at the plunger end (photo 14).
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -61,3 +62,4 @@
 | 11 | [11-funnel-with-oil-after-push.jpg](media/26-12-29/11-funnel-with-oil-after-push.jpg) | Funnel after the push: more oil in it than photo 09, pinkish with darker streaks. Stopper back in. |
 | 12 | [12-syringe-empty-on-caliper.jpg](media/26-12-29/12-syringe-empty-on-caliper.jpg) | Syringe still connected to the front caliper, pushed right in. |
 | 13 | [13-brake-lever-squeeze-check.jpg](media/26-12-29/13-brake-lever-squeeze-check.jpg) | Hand on a brake lever by the mirror. No bleed funnel or switch pod on this side. |
+| 14 | [14-syringe-upright-second-push.jpg](media/26-12-29/14-syringe-upright-second-push.jpg) | Syringe of oil connected to the front caliper, tube end at the bottom. Caliper looks wet with oil. |
