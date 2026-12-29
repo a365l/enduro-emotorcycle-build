@@ -133,6 +133,8 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 
 **Root cause:** Hypothesis, unconfirmed. Suspect 1: Fardriver Cruise Function engaged after a steady hold - normally cancelled by the brake, but my brake cut-offs aren't wired. Suspect 2: throttle signal fault (lost ground or signal shorted towards 5 V) in the adapter wiring.
 
+**Update 29/12/26:** first ride (app: 3 trips, 1.2 miles, 20 min). The throttle never ran on after release. Encouraging, but it was only seen occasionally before and there's no recording, so still open until the wiggle test and a recorded release test.
+
 **Fix:** Cruise OFF. Measure throttle signal at idle (~0.8-1.0 V expected). Wire brake cut-off switches. Fit a handlebar kill switch.
 
 **Retest result:** PENDING - no running until resolved.
@@ -155,6 +157,8 @@ _Running record: symptom → root cause → fix → retest. Add entries as issue
 - Possibly the same cause as FL-007, or a hold/regen setting (Energy feedback was on 0-follow).
 
 **Update 03/12/26:** with Cruise OFF, Assist Roll OFF and Energy feedback none, runs mostly wound down cleanly, but on one run the hum continued indefinitely after the wheel stopped, until key off. So the settings are not the whole cause. Next suspect: throttle signal not returning to idle (wiring/adapter, or a sticky throttle).
+
+**Update 29/12/26:** hum barely there on the first ride, felt sometimes. Phase current during it not recorded, so still open.
 
 **Fix:** Check throttle V + phase current in the Graph tab while it hums. Try Cruise/P off and regen 1 (none).
 

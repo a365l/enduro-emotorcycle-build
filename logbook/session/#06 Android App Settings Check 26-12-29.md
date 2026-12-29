@@ -22,7 +22,10 @@
 - Still a bit janky. The fat front wheel feels floaty and weird, and the forks are really cheap aluminium ones.
 - The headset wobbles, and the front end feels kind of hollow.
 - Think I felt the pegs shifting slightly. Can't move them by hand.
-- Throttle release, any hum, brake feel and temperatures on the ride not written down yet.
+- The throttle never ran away. I was very scared of it, but it never kept going after I let go.
+- The hum was barely there. I could feel it sometimes. No current reading taken while it did it.
+- The headlight is essentially useless because it's pointing up. The mount broke on my old build, so it's zip tied.
+- Brake feel and temperatures on the ride not written down yet.
 
 ## Settings on 29/12/26
 | Setting | Value |
