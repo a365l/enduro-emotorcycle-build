@@ -14,6 +14,7 @@
 - 16:47: going again on the front. Air came out of the nipple when I put the tube on. Syringe held upright this time so the air sits at the plunger end (photo 14).
 - 17:18: getting ready to pump the tyres up with a 12 V pump off the car. Rear sidewall says tube type, 4PR, 49P, max load 185 kg at 225 kPa cold (photo 15), which is about 32.6 psi. Target 25 psi. Pressure reached not recorded yet.
 - 17:24: read the front sidewall: 26x4.0 (98-559), 100/90-22, 24B, part code looks like K1151E (photo 16). 24B is a load index of about 85 kg and a speed rating of 50 km/h, so the front tyre isn't rated for what this bike can do. No max pressure visible in the photo.
+- 18:26: app diagnostics with the wheel stopped (photo 17). Throttle 0.84 V reads 0, 0 A on both phases and the battery line, 81.0 V, MOS 37 C, motor 36 C, gear shows Drive 2. It's a snapshot at rest, so it doesn't close FL-007 or FL-008.
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -68,3 +69,4 @@
 | 14 | [14-syringe-upright-second-push.jpg](media/26-12-29/14-syringe-upright-second-push.jpg) | Syringe of oil connected to the front caliper, tube end at the bottom. Caliper looks wet with oil. |
 | 15 | [15-rear-tyre-sidewall-rating.jpg](media/26-12-29/15-rear-tyre-sidewall-rating.jpg) | Rear tyre sidewall: tube type, 4PR, 49P, max load 185 kg at 225 kPa cold. |
 | 16 | [16-front-tyre-sidewall.jpg](media/26-12-29/16-front-tyre-sidewall.jpg) | Front tyre sidewall: 26x4.0, 98-559, 100/90-22, 24B. |
+| 17 | [17-app-diagnostics-at-rest.jpg](media/26-12-29/17-app-diagnostics-at-rest.jpg) | App diagnostics page at rest: 0 A, 0 rpm, 81.0 V, throttle 0.84 V, MOS 37 C, motor 36 C, Drive 2. |
