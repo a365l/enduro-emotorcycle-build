@@ -1,5 +1,5 @@
 # Session 05 - 28/12/26 - Peg Nyloc Nut
-- Time: photos taken at 19:52. Start and finish not recorded.
+- Time in the garage: about 19:50 to 00:20, so roughly 4 h 30 min. Taken from my first and last photos.
 - Phase 3, finishing the peg conversion
 
 ## What I did
@@ -38,6 +38,7 @@
 - 23:30: battery unplugged. Both cut ends of the switch cable stripped back and a 3-pin JST pair ready to go in (photo 32).
 - 23:42: first half of the switch plug done with red butt crimps (photo 33). White + orange, brown and yellow only, the other four aren't used for now.
 - 23:54: both halves of the switch plug crimped (photo 35), so the switch can now be unplugged from the frame. Battery still unplugged. Spare wires still to seal, and not tested through the new plug yet.
+- 00:20 (29/12): new bolts in on the rear brake adapter (photos 36-37), replacing the old slotted ones. The white washers are still under the heads. Torque and Loctite not recorded.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -59,7 +60,7 @@
 - DC-DC negative splice: pull test not recorded yet. Continuity passed, but no reading written down.
 - DC-DC output wires are marked 2.5 mm², but red terminals are for 0.5-1.5 mm². Tug test not recorded yet.
 - Fuse holder clamp: tug test not recorded yet.
-- New caliper bolts: confirm thread size and length against the old ones before fitting. There are two head types in the bag, so work out which go where.
+- New rear adapter bolts are in with the white washers still under the heads. The plan was no plastic in the clamp. Check what the washers are, thread engagement, torque and rotor clearance.
 - New switch pod (DK336): sources disagree on whether white or yellow is the light input. Still to map with the meter and test on fused 12 V. No current rating found. Table is in `wiring-key.md`.
 - The 12 V side blade fuses were bought without a holder. The holder was on the first shopping list but got dropped from the final order. Use a spare DEWIN holder with a 3 A tube fuse for now.
 - DC-DC stays on with the key off. Move its fused red feed from B+ to the spare `ACC 72V SW` lead on the switched side of the key, after redoing the ignition crimp (FL-009). Unplug the XT90 until then.
@@ -107,3 +108,5 @@
 | 33 | [33-switch-side-of-jst-plug-crimped.jpg](media/26-12-28/33-switch-side-of-jst-plug-crimped.jpg) | One half of the 3-pin plug: switch white + orange to plug white, brown to plug red, yellow to plug yellow. |
 | 34 | [34-frame-side-of-jst-plug-started.jpg](media/26-12-28/34-frame-side-of-jst-plug-started.jpg) | Second half of the plug started: 12 V feed crimped to the plug's orange. Blue and grey still to do. |
 | 35 | [35-both-halves-of-switch-plug-done.jpg](media/26-12-28/35-both-halves-of-switch-plug-done.jpg) | Both halves of the 3-pin switch plug finished, switch side on top of the frame, frame side in my hand. |
+| 36 | [36-new-adapter-bolts-fitted-edge-view.jpg](media/26-12-28/36-new-adapter-bolts-fitted-edge-view.jpg) | New black button-head bolts in the rear brake adapter, from behind. White washers under both heads, standoffs, caliper and rotor. |
+| 37 | [37-new-adapter-bolts-fitted-side-view.jpg](media/26-12-28/37-new-adapter-bolts-fitted-side-view.jpg) | Same bolts from the side. Motor cable zip-tied where it leaves the axle, close to the rotor. |
