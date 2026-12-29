@@ -8,6 +8,7 @@
 - Regen is off (electronic braking off, mode on coast). It was on EABS medium in the 03/12 screenshot, and I turned it off later that day, so that change has saved.
 - Throttle reads 0 at 0.84 V with my hand off it. Same as the 15/08 baseline (0.83-0.85 V).
 - 16:14: started on the front brake bleed. Caliper off its mount with the hose still connected, yellow bleed block in, zip-tied to the frame (photo 08). Not opened yet.
+- 16:27: funnel is on the lever (photo 09) and I've started on the caliper end (photo 10). I've always had the same problem here: no matter how hard I push the syringe, nothing comes out, it's just resistance. Cause not found yet.
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -53,3 +54,5 @@
 | 06 | [06-app-boost.jpg](media/26-12-29/06-app-boost.jpg) | Boost settings, same current limits as high gear. |
 | 07 | [07-app-field-weakening.jpg](media/26-12-29/07-app-field-weakening.jpg) | Field weakening: Slow, strongest response, gain 50, deep mode off. |
 | 08 | [08-front-caliper-off-bleed-block-in.jpg](media/26-12-29/08-front-caliper-off-bleed-block-in.jpg) | Front caliper zip-tied to the frame next to the front tyre, bleed block in, rubber cap still on the bleed nipple. The hose loops up and back down. |
+| 09 | [09-bleed-funnel-on-front-lever.jpg](media/26-12-29/09-bleed-funnel-on-front-lever.jpg) | Bleed funnel on the front lever with some oil in it and the white stopper rod still in the funnel. |
+| 10 | [10-syringe-and-front-caliper-on-tyre.jpg](media/26-12-29/10-syringe-and-front-caliper-on-tyre.jpg) | Syringe and tube in my hand. Caliper now zip-tied to the front tyre with the bleed block in, small spanner on the floor. |
