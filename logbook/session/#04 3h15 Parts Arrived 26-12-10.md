@@ -62,7 +62,7 @@ At 23:32, once it was all back together, I felt accomplished and then straight a
 
 ## Related files
 - `../../06-failure-log/failure-log.md` (FL-004, FL-006, FL-010)
-- `#03 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
+- `#03 2h15 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
 
 ## Blockers / open questions
 - Peg bolts not here yet.

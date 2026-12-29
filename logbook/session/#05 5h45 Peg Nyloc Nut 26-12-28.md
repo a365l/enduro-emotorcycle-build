@@ -1,5 +1,5 @@
 # Session 05 - 28/12/26 - Peg Nyloc Nut
-- Time in the garage: about 19:50 to 01:25, so roughly 5 h 35 min, no breaks. Start is from my first photo.
+- Time in the garage: about 19:50 to 01:36, so roughly 5 h 45 min, no breaks. Taken from my first and last photos.
 - Phase 3, finishing the peg conversion
 
 ## What I did
@@ -52,8 +52,8 @@ It was pure work, no breaks, and it's kind of incredible that I didn't get bored
 - Nyloc instead of a plain nut, because it won't vibrate loose.
 
 ## Related files
-- `#04 Parts Arrived 26-12-10.md` (pegs first fitted)
-- `#03 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
+- `#04 3h15 Parts Arrived 26-12-10.md` (pegs first fitted)
+- `#03 2h15 Settings Check & Rotor Chamfer 26-12-03.md` (peg parts decisions)
 - `../../06-failure-log/failure-log.md` (FL-009 crimps, FL-011 loose wires)
 - `../../02-trade-studies/caliper-bolt-selection-raw-notes.md` (why I picked these bolts)
 - `../../02-trade-studies/wire-joining-raw-notes.md` (ways to join thin wires)

@@ -1,4 +1,5 @@
 # Session 03 - 03/12/26 - Settings Check & Rotor Chamfer
+- Time: about 17:10 to 19:25, so roughly 2 h 15 min. Worked out from when I saved the photos and notes, so it could be a bit longer.
 - Phase 3. Following on from Session 02's open issues (runaway throttle, rotor clearance).
 
 ## What I did
