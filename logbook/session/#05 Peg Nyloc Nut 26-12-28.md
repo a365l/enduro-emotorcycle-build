@@ -1,5 +1,5 @@
 # Session 05 - 28/12/26 - Peg Nyloc Nut
-- Time in the garage: about 19:50 to 00:20, so roughly 4 h 30 min. Taken from my first and last photos.
+- Time in the garage: about 19:50 to 01:20, so roughly 5 h 30 min. Taken from my first and last photos.
 - Phase 3, finishing the peg conversion
 
 ## What I did
@@ -39,6 +39,7 @@
 - 23:42: first half of the switch plug done with red butt crimps (photo 33). White + orange, brown and yellow only, the other four aren't used for now.
 - 23:54: both halves of the switch plug crimped (photo 35), so the switch can now be unplugged from the frame. Battery still unplugged. Spare wires still to seal, and not tested through the new plug yet.
 - 00:20 (29/12): new bolts in on the rear brake adapter (photos 36-37), replacing the old slotted ones. The white washers are still under the heads. Torque and Loctite not recorded.
+- 01:21 (29/12): a round 2-pin plug has come apart, both wires off at the pins (photo 38). Need to work out which pin is + and which is - before it's soldered again.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
@@ -110,3 +111,4 @@
 | 35 | [35-both-halves-of-switch-plug-done.jpg](media/26-12-28/35-both-halves-of-switch-plug-done.jpg) | Both halves of the 3-pin switch plug finished, switch side on top of the frame, frame side in my hand. |
 | 36 | [36-new-adapter-bolts-fitted-edge-view.jpg](media/26-12-28/36-new-adapter-bolts-fitted-edge-view.jpg) | New black button-head bolts in the rear brake adapter, from behind. White washers under both heads, standoffs, caliper and rotor. |
 | 37 | [37-new-adapter-bolts-fitted-side-view.jpg](media/26-12-28/37-new-adapter-bolts-fitted-side-view.jpg) | Same bolts from the side. Motor cable zip-tied where it leaves the axle, close to the rotor. |
+| 38 | [38-two-pin-plug-wires-broken-off.jpg](media/26-12-28/38-two-pin-plug-wires-broken-off.jpg) | Back of the round 2-pin plug with bits of broken wire still soldered to both pins. Red and black cable on the left. |
