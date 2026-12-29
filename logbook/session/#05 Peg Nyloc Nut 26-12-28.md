@@ -40,6 +40,8 @@
 - 23:54: both halves of the switch plug crimped (photo 35), so the switch can now be unplugged from the frame. Battery still unplugged. Spare wires still to seal, and not tested through the new plug yet.
 - 00:20 (29/12): new bolts in on the rear brake adapter (photos 36-37), replacing the old slotted ones. The white washers are still under the heads. Torque and Loctite not recorded.
 - 01:21 (29/12): a round 2-pin plug has come apart, both wires off at the pins (photo 38). Need to work out which pin is + and which is - before it's soldered again.
+- 01:27: the broken plug is the charger's. Fitted it to the bike's charge port to match the pins up. It only fits one way, and pin 1 is +, pin 2 is - (photo 39). Meter reading not recorded yet.
+- Lesson: don't plug a broken plug into the port. The port is live, so the bare stubs on the back are live too.
 
 ## How tonight actually went
 It was pure work, no breaks, and it's kind of incredible that I didn't get bored. Around 20:15 I felt lost and like everything was breakable. By 22:42 the headlight was on, and I was not thinking that was gonna work. Must really want to ride this bike.
@@ -115,3 +117,4 @@ It was pure work, no breaks, and it's kind of incredible that I didn't get bored
 | 36 | [36-new-adapter-bolts-fitted-edge-view.jpg](media/26-12-28/36-new-adapter-bolts-fitted-edge-view.jpg) | New black button-head bolts in the rear brake adapter, from behind. White washers under both heads, standoffs, caliper and rotor. |
 | 37 | [37-new-adapter-bolts-fitted-side-view.jpg](media/26-12-28/37-new-adapter-bolts-fitted-side-view.jpg) | Same bolts from the side. Motor cable zip-tied where it leaves the axle, close to the rotor. |
 | 38 | [38-two-pin-plug-wires-broken-off.jpg](media/26-12-28/38-two-pin-plug-wires-broken-off.jpg) | Back of the round 2-pin plug with bits of broken wire still soldered to both pins. Red and black cable on the left. |
+| 39 | [39-matching-charger-plug-to-bike-port.jpg](media/26-12-28/39-matching-charger-plug-to-bike-port.jpg) | Broken charger plug pushed into the bike's charge port to match the pins. |

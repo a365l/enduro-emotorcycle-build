@@ -63,6 +63,8 @@ Controller B+ ──[FUSE 3–5 A]──red── KEY SWITCH ──orange── 
 |---|---|---|---|
 | Charge port | Battery | Inline yellow blade fuse | ⚠️ Blade fuse is likely a 32 V part. Replace with one rated ≥ 72 V DC. |
 
+Charge plug, round 2-pin, keyed so it only fits one way (29/12/26): **pin 1 = +, pin 2 = −**. Meter reading still to record. Check the charger's polarity with the meter after any repair, before plugging it into the bike.
+
 ### 4. Motor (QS205 → controller)
 
 | Wire | Function | Notes |
