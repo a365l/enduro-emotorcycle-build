@@ -43,6 +43,7 @@
 - 01:27: the broken plug is the charger's. Fitted it to the bike's charge port to match the pins up. It only fits one way, and pin 1 is +, pin 2 is - (photo 39). Meter reading not recorded yet.
 - Lesson: don't plug a broken plug into the port. The port is live, so the bare stubs on the back are live too.
 - 01:36: soldered the charger plug (photo 40). One of my best solders ever. Usually the wire doesn't heat up enough and I'm just dumping molten solder on top. This time the metal got hot enough and I saw the solder seep in, which I never usually see. Not insulated or tested yet.
+- About 00:57: finished for the night. Side panels on, bike off the strap and standing on its own. Sat on it, tried the pegs, and the light came on with the new switch plug in.
 
 ## How tonight actually went
 It was pure work, no breaks, and it's kind of incredible that I didn't get bored. Around 20:15 I felt lost and like everything was breakable. By 22:42 the headlight was on, and I was not thinking that was gonna work. Must really want to ride this bike.
