@@ -12,6 +12,7 @@
 - 16:35: got the oil moving this time. Half filled the syringe and all of it went in through the caliper, up to the funnel (photos 11-12). The stopper was in the funnel when it wouldn't push, which might be why, not confirmed. Closed the nipple. Not finished yet, still to drain down and check the lever feel.
 - 16:39: checked the lever feel and I'm happy with it (photo 13). Turned out I'd squeezed the wrong lever. The one I'm bleeding isn't done yet.
 - 16:47: going again on the front. Air came out of the nipple when I put the tube on. Syringe held upright this time so the air sits at the plunger end (photo 14).
+- 17:18: getting ready to pump the tyres up with a 12 V pump off the car. Rear sidewall says tube type, 4PR, 49P, max load 185 kg at 225 kPa cold (photo 15), which is about 32.6 psi. Target 25 psi. Pressure reached not recorded yet.
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -63,3 +64,4 @@
 | 12 | [12-syringe-empty-on-caliper.jpg](media/26-12-29/12-syringe-empty-on-caliper.jpg) | Syringe still connected to the front caliper, pushed right in. |
 | 13 | [13-brake-lever-squeeze-check.jpg](media/26-12-29/13-brake-lever-squeeze-check.jpg) | Hand on a brake lever by the mirror. No bleed funnel or switch pod on this side. |
 | 14 | [14-syringe-upright-second-push.jpg](media/26-12-29/14-syringe-upright-second-push.jpg) | Syringe of oil connected to the front caliper, tube end at the bottom. Caliper looks wet with oil. |
+| 15 | [15-rear-tyre-sidewall-rating.jpg](media/26-12-29/15-rear-tyre-sidewall-rating.jpg) | Rear tyre sidewall: tube type, 4PR, 49P, max load 185 kg at 225 kPa cold. |
