@@ -15,7 +15,14 @@
 - 17:18: getting ready to pump the tyres up with a 12 V pump off the car. Rear sidewall says tube type, 4PR, 49P, max load 185 kg at 225 kPa cold (photo 15), which is about 32.6 psi. Target 25 psi. Pressure reached not recorded yet.
 - 17:24: read the front sidewall: 26x4.0 (98-559), 100/90-22, 24B, part code looks like K1151E (photo 16). 24B is a load index of about 85 kg and a speed rating of 50 km/h, so the front tyre isn't rated for what this bike can do. No max pressure visible in the photo.
 - 18:26: app diagnostics with the wheel stopped (photo 17). Throttle 0.84 V reads 0, 0 A on both phases and the battery line, 81.0 V, MOS 37 C, motor 36 C, gear shows Drive 2. It's a snapshot at rest, so it doesn't close FL-007 or FL-008.
-- 18:50: the app's activity page shows 3 trips, 1.2 miles and 20 min in total, with the pack at 79.3 V (photo 18). It was 81.0 V at 18:26. How it rode, and whether these were real rides or stand runs, still to write up.
+- 18:50: the app's activity page shows 3 trips, 1.2 miles and 20 min in total, with the pack at 79.3 V (photo 18). It was 81.0 V at 18:26. Ride notes are below.
+
+## First ride on this setup
+- She did good. At first it seemed mediocre and felt exactly the same as the old controller. Then I found the tuning menu and saw I was in medium gear (there's no gear switch fitted), so I put it up to 350 phase amps from 290 and the throttle response onto the most responsive. Then it definitely started to get going.
+- Still a bit janky. The fat front wheel feels floaty and weird, and the forks are really cheap aluminium ones.
+- The headset wobbles, and the front end feels kind of hollow.
+- Think I felt the pegs shifting slightly. Can't move them by hand.
+- Throttle release, any hum, brake feel and temperatures on the ride not written down yet.
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -41,6 +48,8 @@
 - `../../06-failure-log/failure-log.md` (FL-004 to FL-008)
 
 ## Blockers / open questions
+- **Pegs may have shifted on the ride.** They're only held by friction. Mark them, check the torque and retest. Not confirmed yet.
+- **Headset is loose.** Adjust it and check the bearings before riding again, then see how much of the floaty feeling is left.
 - Phase current reads 350 A. My power calc says 300 A, and there's no older screenshot of the amps to compare with. Not sure when it changed.
 - Mid gear has a higher speed limit (1125 rpm) than high gear (900 rpm).
 - Field weakening is on Slow, and the app warns that Slow can cause overcurrent. No older screenshot to compare.
