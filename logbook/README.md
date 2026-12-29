@@ -19,3 +19,4 @@ Each session covers: What I did, Decisions made, Related files, Blockers / open 
 | [#03](./session/%2303%202h15%20Settings%20Check%20%26%20Rotor%20Chamfer%2026-12-03.md) | 03/12/26 | 2 h 15 min | 3 | Rotor chamfered, Fardriver settings checked (Cruise already off, Assist Roll on) |
 | [#04](./session/%2304%203h15%20Parts%20Arrived%2026-12-10.md) | 10/12/26 | 3 h 15 min | 3 | Parts arrived: rotor, sintered pads, crimper, fuses, DC fuse holders, washers. Waiting on peg bolts |
 | [#05](./session/%2305%205h45%20Peg%20Nyloc%20Nut%2026-12-28.md) | 28/12/26 | 5 h 45 min | 3 | Peg nyloc fitted, new switch pod on the bars, headlight working from the 72 V pack through the DC-DC |
+| [#06](./session/%2306%20Android%20App%20Settings%20Check%2026-12-29.md) | 29/12/26 | In progress | 3 | New Android app, all Fardriver settings screenshotted and compared with 03/12. Brake bleed planned |

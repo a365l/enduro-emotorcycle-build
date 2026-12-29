@@ -1,0 +1,53 @@
+# Session 06 - 29/12/26 - Android App Settings Check
+- Time: in progress. App screenshots taken at 15:17. Start and finish still to add.
+- Phase 3, getting the settings and brakes ready for a first ride
+
+## What I did
+- Moved to an Android phone, so I'm using a different app for the Fardriver. Took screenshots of every tuning page (photos 01-07) to check nothing changed.
+- Compared them with my 03/12 screenshots (Session 03, photo 03). Speed limits match: high 30% = 900 rpm, mid 37% = 1125 rpm, low 29% = 875 rpm (the new app shows rpm out of 3000). Mid gear line current is still 50%.
+- Regen is off (electronic braking off, mode on coast). It was on EABS medium in the 03/12 screenshot, and I turned it off later that day, so that change has saved.
+- Throttle reads 0 at 0.84 V with my hand off it. Same as the 15/08 baseline (0.83-0.85 V).
+
+## Settings on 29/12/26
+| Setting | Value |
+|---|---|
+| High gear | 900 rpm, 100 A line, 350 A phase |
+| Mid gear | 1125 rpm, 50% line, 75% phase |
+| Low gear | 875 rpm, 25% line, 50% phase |
+| Speed limiter / reverse | 875 rpm / 100 rpm |
+| Throttle accel / decel / release | 128 / 128 / 0 |
+| Accel and release response | 8 |
+| Throttle profile | Linear |
+| Regen normal / max | 12 A / 40 A (electronic braking off, coast mode) |
+| Full-battery point | 1250 (about 87.9 V) |
+| Boost | 100 A line, 350 A phase, duration 45, release delay 90 |
+| Field weakening | Profile 2 (Slow), response 0 (strongest), gain 50, deep mode off |
+
+## Decisions made
+-
+
+## Related files
+- `#03 2h15 Settings Check & Rotor Chamfer 26-12-03.md` (last settings check)
+- `../../05-testing/fardriver-tuning/README.md` (current settings)
+- `../../06-failure-log/failure-log.md` (FL-004 to FL-008)
+
+## Blockers / open questions
+- Phase current reads 350 A. My power calc says 300 A, and there's no older screenshot of the amps to compare with. Not sure when it changed.
+- Mid gear has a higher speed limit (1125 rpm) than high gear (900 rpm).
+- Field weakening is on Slow, and the app warns that Slow can cause overcurrent. No older screenshot to compare.
+- These pages don't show Cruise, P or Assist Roll. Need a screenshot of those in the new app.
+- The 0.84 V is at rest only. FL-007 (runaway) and FL-008 (hum) are still open until the throttle wiggle test and a recorded retest.
+
+## Next session
+- Planned: bleed the brakes. Record what I used, how much air came out, and lever feel before and after.
+
+## Photo log
+| # | File | What it shows |
+|---|---|---|
+| 01 | [01-app-gears.jpg](media/26-12-29/01-app-gears.jpg) | Speed, line and phase current for each gear, speed limiter and reverse. |
+| 02 | [02-app-power-curve.jpg](media/26-12-29/02-app-power-curve.jpg) | Motor current limit against rpm: 100% up to 250 rpm, about 50% around 1125, 0% from 1625. |
+| 03 | [03-app-response.jpg](media/26-12-29/03-app-response.jpg) | Throttle response settings. |
+| 04 | [04-app-regen.jpg](media/26-12-29/04-app-regen.jpg) | Regen settings: electronic braking off, coast mode. |
+| 05 | [05-app-regen-curve.jpg](media/26-12-29/05-app-regen-curve.jpg) | Regen strength against rpm: 25% up to 1375, then down to 0%. |
+| 06 | [06-app-boost.jpg](media/26-12-29/06-app-boost.jpg) | Boost settings, same current limits as high gear. |
+| 07 | [07-app-field-weakening.jpg](media/26-12-29/07-app-field-weakening.jpg) | Field weakening: Slow, strongest response, gain 50, deep mode off. |
