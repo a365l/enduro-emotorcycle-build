@@ -9,6 +9,7 @@
 - Throttle reads 0 at 0.84 V with my hand off it. Same as the 15/08 baseline (0.83-0.85 V).
 - 16:14: started on the front brake bleed. Caliper off its mount with the hose still connected, yellow bleed block in, zip-tied to the frame (photo 08). Not opened yet.
 - 16:27: funnel is on the lever (photo 09) and I've started on the caliper end (photo 10). I've always had the same problem here: no matter how hard I push the syringe, nothing comes out, it's just resistance. Cause not found yet.
+- 16:35: got the oil moving this time. Half filled the syringe and all of it went in through the caliper, up to the funnel (photos 11-12). The stopper was in the funnel when it wouldn't push, which might be why, not confirmed. Closed the nipple. Not finished yet, still to drain down and check the lever feel.
 
 ## Settings on 29/12/26
 | Setting | Value |
@@ -56,3 +57,5 @@
 | 08 | [08-front-caliper-off-bleed-block-in.jpg](media/26-12-29/08-front-caliper-off-bleed-block-in.jpg) | Front caliper zip-tied to the frame next to the front tyre, bleed block in, rubber cap still on the bleed nipple. The hose loops up and back down. |
 | 09 | [09-bleed-funnel-on-front-lever.jpg](media/26-12-29/09-bleed-funnel-on-front-lever.jpg) | Bleed funnel on the front lever with some oil in it and the white stopper rod still in the funnel. |
 | 10 | [10-syringe-and-front-caliper-on-tyre.jpg](media/26-12-29/10-syringe-and-front-caliper-on-tyre.jpg) | Syringe and tube in my hand. Caliper now zip-tied to the front tyre with the bleed block in, small spanner on the floor. |
+| 11 | [11-funnel-with-oil-after-push.jpg](media/26-12-29/11-funnel-with-oil-after-push.jpg) | Funnel after the push: more oil in it than photo 09, pinkish with darker streaks. Stopper back in. |
+| 12 | [12-syringe-empty-on-caliper.jpg](media/26-12-29/12-syringe-empty-on-caliper.jpg) | Syringe still connected to the front caliper, pushed right in. |
