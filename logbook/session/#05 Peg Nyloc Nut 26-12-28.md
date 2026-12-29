@@ -1,5 +1,5 @@
 # Session 05 - 28/12/26 - Peg Nyloc Nut
-- Time in the garage: about 19:50 to 01:20, so roughly 5 h 30 min. Taken from my first and last photos.
+- Time in the garage: about 19:50 to 01:25, so roughly 5 h 35 min, no breaks. Start is from my first photo.
 - Phase 3, finishing the peg conversion
 
 ## What I did
@@ -40,6 +40,9 @@
 - 23:54: both halves of the switch plug crimped (photo 35), so the switch can now be unplugged from the frame. Battery still unplugged. Spare wires still to seal, and not tested through the new plug yet.
 - 00:20 (29/12): new bolts in on the rear brake adapter (photos 36-37), replacing the old slotted ones. The white washers are still under the heads. Torque and Loctite not recorded.
 - 01:21 (29/12): a round 2-pin plug has come apart, both wires off at the pins (photo 38). Need to work out which pin is + and which is - before it's soldered again.
+
+## How tonight actually went
+It was pure work, no breaks, and it's kind of incredible that I didn't get bored. Around 20:15 I felt lost and like everything was breakable. By 22:42 the headlight was on, and I was not thinking that was gonna work. Must really want to ride this bike.
 
 ## Decisions made
 - Nyloc instead of a plain nut, because it won't vibrate loose.
